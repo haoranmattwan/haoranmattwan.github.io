@@ -17,7 +17,7 @@ output-file: Haoran-Wan-CV.pdf
 
 ```{=typst}
 // Haoran (Matt) Wan, Academic CV
-// Last revised October 2026.
+// Last revised Winter 2026.
 // Render with: quarto render Haoran-Wan-CV.qmd
 // Design: black text throughout; Duke Navy (#012169) is the only color,
 // used for the name, section headings, section rules, and links.
@@ -40,7 +40,7 @@ output-file: Haoran-Wan-CV.pdf
         columns: (1fr, 1fr),
         align: (left, right),
         [Haoran (Matt) Wan],
-        [Curriculum Vitae, October 2026]
+        [Curriculum Vitae, Winter 2026]
       )
     }
   },
@@ -49,30 +49,37 @@ output-file: Haoran-Wan-CV.pdf
   }
 )
 #set text(font: "EB Garamond", size: 11pt, fill: black)
-#set par(justify: false, leading: 0.7em, spacing: 0.95em)
+// Body text, lists, and dated entries use the same spacing throughout.
+#let paragraph-gap = 0.92em
+#set par(justify: false, leading: 0.7em, spacing: paragraph-gap)
+#set block(spacing: paragraph-gap)
 #show link: set text(fill: navy)
 
+// Use native headings for tagged PDF structure and the bookmark tree.
+// The surrounding blocks keep the same spacing and section rules.
+#set heading(numbering: none, outlined: true, bookmarked: true)
+#show heading: set block(above: 0pt, below: 0pt)
+#show heading: set text(size: 11pt, weight: "bold", fill: black)
+#show heading.where(level: 1): set text(size: 13pt, fill: navy)
+
 #let section(title) = {
-  v(7pt)
-  block(breakable: false, sticky: true, width: 100%, below: 0.8em)[
-    #text(size: 13pt, weight: "bold", fill: navy)[#title]
+  block(above: paragraph-gap + 6pt, breakable: false, sticky: true, width: 100%)[
+    #heading(level: 1)[#title]
     #v(-6pt)
     #line(length: 100%, stroke: 0.5pt + navy)
+    #v(-3pt)
   ]
 }
 
 #let subsection(title) = {
-  v(2pt)
-  block(breakable: false, sticky: true, below: 0.75em)[
-    #text(weight: "bold")[#title]
-  ]
+  block(breakable: false, sticky: true)[#heading(level: 2)[#title]]
 }
 
-// Dated entry: description on the left, year(s) right-aligned on the right.
-#let entry(date, body) = {
-  block(breakable: false, width: 100%, above: 0.8em, below: 0.8em)[
+// Dated entries and references share the same hanging indent.
+#let entry(date, body, date-width: 0.95in) = {
+  block(breakable: false, width: 100%)[
     #grid(
-      columns: (1fr, 0.95in),
+      columns: (1fr, date-width),
       column-gutter: 0.15in,
       par(hanging-indent: 0.3in)[#body],
       align(right)[#date]
@@ -80,21 +87,20 @@ output-file: Haoran-Wan-CV.pdf
   ]
 }
 
-// Reference-list entry with a hanging indent (APA style).
+#let credential(date, body) = entry(date, [#h(0.3in)#body], date-width: auto)
+
 #let item(body) = {
-  block(breakable: false, width: 100%, above: 0.95em, below: 0.95em)[
+  block(breakable: false, width: 100%)[
     #par(hanging-indent: 0.3in)[#body]
   ]
 }
 
+#let institution(name, location) = subsection([#name#text(weight: "regular")[, #location]])
 #let doi(id) = box(link("https://doi.org/" + id))
-
-// Keep a heading together with the entries that follow it.
-#let keep(body) = block(breakable: false, width: 100%, body)
 
 // Title block
 #align(center)[
-  #text(size: 22pt, weight: "bold", fill: navy)[Haoran (Matt) Wan]
+  #text(size: 28pt, weight: "bold", fill: navy)[Haoran (Matt) Wan]
   #v(-10pt)
   #text(size: 10pt, tracking: 1.6pt)[CURRICULUM VITAE]
 ]
@@ -109,7 +115,7 @@ output-file: Haoran-Wan-CV.pdf
     Assistant Professor of Behavioral Science \
     Duke Kunshan University \
     Division of Social Sciences \
-    Kunshan, Jiangsu, China
+    Kunshan,~Jiangsu,~China
   ],
   align(right)[
     #link("mailto:haoran.wan@dukekunshan.edu.cn")[#text("haoran.wan@dukekunshan.edu.cn")] \
@@ -121,62 +127,62 @@ output-file: Haoran-Wan-CV.pdf
   ]
 )
 
-#section([Positions and Appointments])
+#section([Academic Appointments])
 
 #entry([2026–Present], [
-  Duke Kunshan University \
-  Assistant Professor of Behavioral Science, Division of Social Sciences
+  *Duke Kunshan University*, Kunshan,~Jiangsu,~China \
+  Assistant Professor of Behavioral Science, Division of Social Sciences \
+  Director, Behavioral Economics Laboratory
 ])
 
 #section([Education])
 
-#entry([2026], [
-  Washington University in St. Louis \
-  Ph.D., Psychological & Brain Sciences, May 2026 \
-  _Dissertation:_ “Age, income, and the discounting of delayed and probabilistic rewards: The roles of financial resources and attribute salience.” \
+#institution([Washington University in St. Louis], [St.~Louis,~MO,~USA])
+
+#credential([May 2026], [*Ph.D.*, Psychological & Brain Sciences \
+  Dissertation: _Age, income, and the discounting of delayed and probabilistic rewards: The roles of financial resources and attribute salience_ \
   Co-advisors: Leonard Green and Joel Myerson
 ])
 
-#entry([2023], [
-  Washington University in St. Louis \
-  M.A., Psychological & Brain Sciences \
-  _Thesis:_ “Discounting of delayed and probabilistic outcomes across the adult lifespan.” \
-  Graduate Certificate, Quantitative Data Analysis
+#credential([May 2026], [*Graduate Certificate* in Quantitative Data Analysis])
+
+#credential([December 2023], [*M.A.*, Psychological & Brain Sciences \
+  Thesis: _Discounting of delayed and probabilistic outcomes across the adult lifespan_
 ])
 
-#entry([2021], [
-  Reed College \
-  B.A., Economics and Psychology
+#institution([Reed College], [Portland,~OR,~USA])
+
+#credential([May 2021], [*B.A.*, Economics and Psychology \
+  Senior thesis: _Bayesian econometric analysis of individual spending, labor supply, and deferred consumption in a laboratory-based token economy_ \
+  Co-advisors: Timothy Hackenberg and Denise Hare
 ])
+
+#section([Research Funding and Fellowships])
+
+#entry([2026], [*Faculty Start-up Fund*, Duke Kunshan University, Kunshan,~Jiangsu,~China.])
+#entry([2025], [*Pivot 314 Fellowship* (career development), Washington University in St. Louis, St.~Louis,~MO,~USA.], date-width: auto)
+#entry([2021–2026], [*University Fellowship* (doctoral), Washington University in St. Louis, St.~Louis,~MO,~USA.])
+#entry([2020], [*Student Summer Research Fellowship* (undergraduate), Reed College, Portland, OR, USA.], date-width: auto)
+#entry([2018, 2019], [*Opportunity Grants* (undergraduate research), Reed College, Portland, OR, USA.])
 
 #section([Awards and Honors])
 
-#entry([2023, 2025], [Sallie P. Asche Travel Award, Center for Vital Longevity.])
-#entry([2022], [Tony Nevin Student Award, Society for the Quantitative Analyses of Behavior.])
-#entry([2021], [Gerald M. Meier Award for Distinction in Economics, Reed College.])
-#entry([2019–2021], [Commendation for Excellence, Reed College.])
+#entry([2023, 2025], [*Sallie P. Asche Travel Award*, Center for Vital Longevity, Dallas, TX, USA.])
+#entry([2022], [*Tony Nevin Student Award*, Society for the Quantitative Analyses of Behavior.])
+#entry([2021], [*Gerald M. Meier Award for Distinction in Economics*, Reed College, Portland, OR, USA.], date-width: 0.45in)
+#entry([2019–2021], [*Commendation for Excellence*, Reed College, Portland, OR, USA.])
 
-#section([Fellowships and Research Support])
-
-#entry([2026], [Faculty Start-up Fund, Duke Kunshan University.])
-#entry([2025], [Pivot 314 Fellowship, Washington University in St. Louis. Professional development fellowship.])
-#entry([2021–2026], [University Fellowship, Washington University in St. Louis. Doctoral funding fellowship.])
-#entry([2020], [Student Summer Research Fellowship, Reed College. Undergraduate research fellowship.])
-#entry([2017, 2018], [Opportunity Grants, Reed College. Undergraduate research fellowships.])
-
-#keep[
 #section([Peer-Reviewed Publications])
 
-#text(size: 9.5pt, style: "italic")[Analysis code and open data for these articles are linked at #link("https://haoranwan.com/publications.html")[haoranwan.com/publications.html].]
+#block(sticky: true)[#text(size: 9.5pt, style: "italic")[Analysis code and available data are linked at #link("https://haoranwan.com/publications.html")[haoranwan.com/publications.html].]]
 
 #item([*Wan, H.*, Myerson, J., Green, L., Strube, M. J., & Hale, S. (2026). Age, income, and the discounting of delayed and probabilistic rewards. _Frontiers in Psychology, 17_, 1765142. #doi("10.3389/fpsyg.2026.1765142")])
 
 #item([*Wan, H.*, Tan, L., & Hackenberg, T. D. (2026). Behavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy. _Journal of the Experimental Analysis of Behavior, 125_(2), e70095. #doi("10.1002/jeab.70095")])
-]
 
 #item([Myerson, J., Green, L., Vanderveldt, A., & *Wan, H.* (2026). Delay–probability asymmetry in discounting: An anomaly in multiattribute choice. _Journal of the Experimental Analysis of Behavior, 126_(1), e70123. #doi("10.1002/jeab.70123")])
 
-#item([*Wan, H.*, Green, L., & Myerson, J. (2025). Brief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires. _The Psychological Record, 75_, 591–597. #doi("10.1007/s40732-025-00665-w")])
+#item([*Wan, H.*, Green, L., & Myerson, J. (2025). Brief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires. _The Psychological Record, 75_(4), 591–597. #doi("10.1007/s40732-025-00665-w")])
 
 #item([*Wan, H.*, Myerson, J., Green, L., Strube, M. J., & Hale, S. (2025). Age, income, and the discounting of delayed monetary losses. _The Journals of Gerontology: Series B, 80_(11), gbaf162. #doi("10.1093/geronb/gbaf162")])
 
@@ -192,133 +198,137 @@ output-file: Haoran-Wan-CV.pdf
 
 #item([Kirkman, C., *Wan, H.*, & Hackenberg, T. D. (2022). A behavioral-economic analysis of demand and preference for social and food reinforcement in rats. _Learning and Motivation, 77_, 101780. #doi("10.1016/j.lmot.2021.101780")])
 
-#item([*Wan, H.*, Kirkman, C. F., Jensen, G., & Hackenberg, T. D. (2021). Failure to find altruistic food sharing in rats. _Frontiers in Psychology, 12_, 696025. #doi("10.3389/fpsyg.2021.696025")])
+#item([*Wan, H.*, Kirkman, C., Jensen, G., & Hackenberg, T. D. (2021). Failure to find altruistic food sharing in rats. _Frontiers in Psychology, 12_, 696025. #doi("10.3389/fpsyg.2021.696025")])
 
-#keep[
-#section([In Preparation])
+#section([Work in Preparation])
 
 #item([*Wan, H.* Age, income, and the discounting of rewards that are both delayed and probabilistic: The effects of financial and cognitive resources. _Manuscript in preparation._])
 
 #item([*Wan, H.*, Myerson, J., & Green, L. Asymmetric conditioning in the discounting of delayed, probabilistic rewards: A test of three combination rules. _Manuscript in preparation._])
 
 #item([*Wan, H.*, Myerson, J., & Green, L. Delay and probability discounting: From standard to more complex, multi-attribute choice options. _Book chapter in preparation._])
-]
 
-#keep[
 #section([Presentations])
+
+#subsection([Research Seminars])
+
+#item([*Wan, H.* (2026, October 29). _Age differences in intertemporal and risky choice: Financial resources and task structure._ Brown Bag Seminar, Division of Social Sciences, Duke Kunshan University, Kunshan,~Jiangsu,~China.])
+
+#item([*Wan, H.* (2023, April). _The effects of age and income on the discounting of delayed rewards._ Brown Bag Seminar, Department of Psychological & Brain Sciences, Washington University in St. Louis, St.~Louis,~MO,~USA.])
+
+#item([*Wan, H.* (2021, December). _Comparison of the monetary choice questionnaire and the adjusting-amount procedure for measuring delay discounting._ Brown Bag Seminar, Department of Psychological & Brain Sciences, Washington University in St. Louis, St.~Louis,~MO,~USA.])
+
+#subsection([Panel Discussions])
+
+#item([*Wan, H.* (2026, November 14). _AI for research and education_ \[Invited panelist\]. Amplified Individual: Seeing the Individual in AI, Duke Kunshan University, Kunshan,~Jiangsu,~China.])
+
+#item([*Wan, H.* (2026, September). _Is AI making us stupid?_ \[Panel discussion\]. University Dialogue Series, Duke Kunshan University, Kunshan,~Jiangsu,~China.])
 
 #subsection([Conference Talks])
 
-#item([*Wan, H.*, Myerson, J., & Green, L. (2022, May). _Comparison of the adjusting-amount procedure and the monetary choice questionnaire for measuring delay discounting._ 44th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Boston, MA.])
-]
+#item([*Wan, H.*, Myerson, J., & Green, L. (2022, May). _Comparison of the adjusting-amount procedure and the monetary choice questionnaire for measuring delay discounting._ 44th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Boston, MA, USA.])
 
 #item([Hackenberg, T. D., Kirkman, C. F., *Wan, H.*, & Franceschini, C. (2019, September). _Behavioral economics of food and social reinforcement._ 10th International Meeting of the Association for Behavior Analysis International, Stockholm, Sweden.])
 
 #subsection([Conference Posters])
 
-#item([*Wan, H.*, Green, L., & Myerson, J. (2025, May). _Brief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires._ 51st Annual Convention of the Association for Behavior Analysis International, Washington, DC.])
+#item([*Wan, H.*, Green, L., & Myerson, J. (2025, May). _Brief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires._ 51st Annual Convention of the Association for Behavior Analysis International, Washington, DC, USA.])
 
-#item([*Wan, H.*, Green, L., Myerson, J., Strube, M., Hale, S., & Chen, D. (2025, February). _Age, income, and the discounting of delayed monetary losses._ 8th Dallas Aging and Cognition Conference, Dallas, TX.])
+#item([*Wan, H.*, Green, L., Myerson, J., Strube, M., Hale, S., & Chen, D. (2025, February). _Age, income, and the discounting of delayed monetary losses._ 8th Dallas Aging and Cognition Conference, Dallas, TX, USA.])
 
-#item([*Wan, H.*, Green, L., & Myerson, J. (2024, May). _Discounting delayed losses: Do different procedures and measures assess the same construct?_ 50th Annual Convention of the Association for Behavior Analysis International, Philadelphia, PA.])
+#item([*Wan, H.*, Green, L., & Myerson, J. (2024, May). _Discounting delayed losses: Do different procedures and measures assess the same construct?_ 50th Annual Convention of the Association for Behavior Analysis International, Philadelphia, PA, USA.])
 
-#item([*Wan, H.*, Myerson, J., Green, L., & Strube, M. (2024, May). _Discounting of rewards that are both delayed and probabilistic: A comparison of models._ 46th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Philadelphia, PA.])
+#item([*Wan, H.*, Myerson, J., Green, L., & Strube, M. (2024, May). _Discounting of rewards that are both delayed and probabilistic: A comparison of models._ 46th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Philadelphia, PA, USA.])
 
-#item([*Wan, H.*, Green, L., & Myerson, J. (2023, May). _Changes in discounting of gains and losses across adulthood._ 49th Annual Convention of the Association for Behavior Analysis International, Denver, CO.])
+#item([*Wan, H.*, Green, L., & Myerson, J. (2023, May). _Changes in discounting of gains and losses across adulthood._ 49th Annual Convention of the Association for Behavior Analysis International, Denver, CO, USA.])
 
-#item([*Wan, H.*, Schulingkamp, R., & Hackenberg, T. (2023, May). _Social familiarity and reinforcement value: A behavioral-economic analysis of demand for social interaction in rats._ 45th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Denver, CO.])
+#item([*Wan, H.*, Schulingkamp, R., & Hackenberg, T. (2023, May). _Social familiarity and reinforcement value: A behavioral-economic analysis of demand for social interaction in rats._ 45th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Denver, CO, USA.])
 
-#item([*Wan, H.*, Green, L., Myerson, J., Strube, M., & Hale, S. (2023, February). _The effects of age and income on discounting of delayed rewards._ 7th Dallas Aging and Cognition Conference, Dallas, TX.])
+#item([*Wan, H.*, Green, L., Myerson, J., Strube, M., & Hale, S. (2023, February). _The effects of age and income on discounting of delayed rewards._ 7th Dallas Aging and Cognition Conference, Dallas, TX, USA.])
 
-#item([Cao, A., Tan, L., *Wan, H.*, & Hackenberg, T. D. (2022, May). _Own- and cross-price demand elasticity with specific and generalized conditioned reinforcers in a token economy with pigeons._ 44th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Boston, MA.])
+#item([Cao, A., Tan, L., *Wan, H.*, & Hackenberg, T. D. (2022, May). _Own- and cross-price demand elasticity with specific and generalized conditioned reinforcers in a token economy with pigeons._ 44th Annual Meeting of the Society for the Quantitative Analyses of Behavior, Boston, MA, USA.])
 
 #item([*Wan, H.*, Tan, L., & Hackenberg, T. D. (2021, May). _Economic analysis of pigeons’ token production, exchange, and accumulation in a laboratory-based token economy._ 43rd Annual Meeting of the Society for the Quantitative Analyses of Behavior (virtual).])
 
-#item([*Wan, H.*, Kirkman, C. F., Franceschini, C., & Hackenberg, T. D. (2019, May). _Failure to find altruistic behavior in rats._ 45th Annual Convention of the Association for Behavior Analysis International, Chicago, IL.])
+#item([*Wan, H.*, Kirkman, C. F., Franceschini, C., & Hackenberg, T. D. (2019, May). _Failure to find altruistic behavior in rats._ 45th Annual Convention of the Association for Behavior Analysis International, Chicago,~IL,~USA.])
 
-#subsection([University Talks and Panels])
+#section([Teaching])
 
-#item([*Wan, H.* (2026, September). _Is AI making us stupid?_ \[Panel discussion\]. University Dialogue Series, Duke Kunshan University, Kunshan, China.])
+#institution([Duke Kunshan University], [Kunshan,~Jiangsu,~China])
 
-#item([*Wan, H.* (2023, April). _The effects of age and income on the discounting of delayed rewards._ Washington University in St. Louis, St. Louis, MO.])
+#entry([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 101: _Introduction to Behavioral Science_], date-width: auto)
+#entry([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 202: _Institutions, Groups, and Society_], date-width: auto)
 
-#item([*Wan, H.* (2021, December). _Comparison of the monetary choice questionnaire and the adjusting-amount procedure for measuring delay discounting._ Washington University in St. Louis, St. Louis, MO.])
+#institution([Washington University in St. Louis], [St.~Louis,~MO,~USA])
 
-#section([Teaching Experience])
+#block(sticky: true)[Graduate Teaching Assistant]
+#entry([Spring 2025], [#h(0.3in)PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
 
-#entry([2026–2027], [
-  Instructor, Duke Kunshan University \
-  BEHAVSCI 101: Introduction to Behavioral Science (Fall 2026, Spring 2027) \
-  BEHAVSCI 202: Institutions, Groups, and Society (Fall 2026, Spring 2027)
-])
+#block(sticky: true)[Lecturer]
+#entry([Fall 2024], [#h(0.3in)PSYCH 102: _First-Year Opportunity: Contemporary Issues in Psychology_])
 
-#entry([2025], [
-  Graduate Teaching Assistant, Washington University in St. Louis \
-  PSYCH 5068: Hierarchical Linear Models (M. J. Strube)
-])
+#block(sticky: true)[Assistant to Instructor]
+#entry([Spring 2024], [#h(0.3in)PSYCH 3890: _Advanced Psychological Statistics_ (S. Cooper & J. Jackson)])
+#entry([Fall 2022, Fall 2023], [#h(0.3in)PSYCH 361: _Psychology of Learning_ (L. Green)], date-width: auto)
+#entry([Spring 2023], [#h(0.3in)PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
 
-#entry([2024], [
-  Lecturer, Washington University in St. Louis \
-  PSYCH 102: First-Year Opportunity — Contemporary Issues in Psychology
-])
-
-#entry([2022–2024], [
-  Assistant to Instructor, Washington University in St. Louis \
-  PSYCH 3890: Advanced Psychological Statistics (S. Cooper & J. Jackson) \
-  PSYCH 5068: Hierarchical Linear Models (M. J. Strube) \
-  PSYCH 361: Psychology of Learning (L. Green)
-])
+#institution([Reed College], [Portland, OR, USA])
 
 #entry([2020–2021], [
-  Teaching Assistant, Reed College \
-  ECON 201: Introduction to Economic Analysis (D. Hare) \
-  PSYCH 203/373: Learning & Comparative Psychology / Learning (T. Hackenberg)
+  Teaching Assistant \
+  ECON 201: _Introduction to Economic Analysis_ (D. Hare) \
+  PSYCH 203: _Learning & Comparative Psychology_ (T. Hackenberg) \
+  PSYCH 373: _Learning_ (T. Hackenberg)
 ])
 
-#section([Research Mentoring])
+#section([Research Supervision and Mentoring])
 
-#entry([2025], [Mars, W. “Discounting of probabilistic losses across the adult lifespan.” Research project, Washington University in St. Louis.])
-#entry([2025], [Chen, D. “Age, income, and the discounting of delayed monetary losses.” Research project, Washington University in St. Louis.])
-#entry([2024], [Salazar, S. “From simple to complex: The predictive validity of reward discounting in financial and health domains.” Research project, Washington University in St. Louis.])
-#entry([2023], [Rosenthal, D. “Do you (scarcity) mind(set)?: A subjective examination of scarcity theory.” Senior honors thesis, Washington University in St. Louis.])
-#entry([2022], [Sheldon, M. “The relation between probability and delay discounting: What is the immediate probabilistic value of a delayed reward?” Honors thesis, Washington University in St. Louis.])
+#institution([Duke Kunshan University], [Kunshan,~Jiangsu,~China])
 
-#keep[
+#block(sticky: true)[Faculty Advisor]
+
+#entry([2026–Present], [*A. Salazar* (Class of 2028). _The effects of preferred athletic clothing on exercise performance and self-perception._ Undergraduate capstone project.])
+#entry([2026–Present], [#link("https://ine.dukekunshan.edu.cn/project/b-e-s-t/")[*B.E.S.T.*] _Pre-psychological counselling: Improving the first step of psychological help-seeking in China._ DKU Innovation Incubator research project.])
+
+#institution([Washington University in St. Louis], [St.~Louis,~MO,~USA])
+
+#entry([2025], [*W. Mars*. _Discounting of probabilistic losses across the adult lifespan._ Research project.])
+#entry([2025], [*D. Chen*. _Age, income, and the discounting of delayed monetary losses._ Research project.])
+
+#entry([2024], [*S. Salazar*. _From simple to complex: The predictive validity of reward discounting in financial and health domains._ Research project.])
+#entry([2023], [*D. Rosenthal*. _Do you (scarcity) mind(set)? A subjective examination of scarcity theory._ Senior honors thesis.])
+#entry([2022], [*M. Sheldon*. _The relation between probability and delay discounting: What is the immediate probabilistic value of a delayed reward?_ Honors thesis.])
+
 #section([Academic and Professional Service])
 
-#subsection([Ad Hoc Reviewer])
+Ad hoc reviewer for the _Journal of the Experimental Analysis of Behavior_ and _Behavioural Processes_.
 
-_Journal of the Experimental Analysis of Behavior_ \
-_Behavioural Processes_
-
-#subsection([Professional Service])
-
-#entry([2024], [Judge, 29th Graduate Student Research Symposium, Washington University in St. Louis.])
+#entry([2024], [Judge, 29th Graduate Student Research Symposium, Washington~University~in~St.~Louis, St.~Louis,~MO,~USA.])
 #entry([2023], [Volunteer, Society for the Quantitative Analyses of Behavior.])
-#entry([2022–2023], [Chair, Graduate Student Brown Bag Series, Department of Psychological & Brain Sciences, Washington University in St. Louis.])
-]
+#entry([2022–2023], [Chair, Graduate Student Brown Bag Series, Department of Psychological & Brain Sciences, Washington University in St. Louis, St.~Louis,~MO,~USA.])
 
-#keep[
 #section([Industry Experience])
 
-#entry([2025], [Data Scientist & Software Engineer, Swipesum, St. Louis, MO.])
-#entry([2024], [Quantitative Medicine Analyst, Critical Path Institute, Tucson, AZ.])
-#entry([2019], [Legal & Fixed-Income Analyst, Shenzhen Stock Exchange, Shenzhen, China.])
-]
+#entry([Fall~2025], [Software Engineer, Swipesum, St.~Louis,~MO,~USA.], date-width: auto)
+#entry([Summer~2025], [Data Scientist, Swipesum, St.~Louis,~MO,~USA.], date-width: auto)
+#entry([Summer~2024], [Quantitative Medicine Analyst, Critical Path Institute, Tucson,~AZ,~USA.], date-width: auto)
+#entry([Summer~2019], [Legal & Fixed-Income Analyst, Shenzhen Stock Exchange, Shenzhen,~Guangdong,~China.], date-width: auto)
 
-#keep[
 #section([Professional Development])
 
-#entry([2026], [Certificate in Innovative Curriculum Design and Pedagogy, Duke Kunshan University.])
-#entry([2026], [Learning Innovation Fellowship (LIF) Program, Center for Teaching and Learning, Duke Kunshan University. Certificate of completion, August 2026.])
-]
+#entry([2026], [Certificate in Innovative Curriculum Design and Pedagogy, Duke Kunshan University, Kunshan,~Jiangsu,~China.])
+#entry([2026], [Learning Innovation Fellowship (LIF) Program, Center for Teaching and Learning, Duke~Kunshan~University, Kunshan,~Jiangsu,~China. Certificate awarded August~2026.])
 
-#keep[
+#section([Methodological and Computational Skills])
+
+#item([*Quantitative methods.* Experimental design, psychometrics, Bayesian and hierarchical modeling, mixed-effects models, and mathematical modeling of choice.])
+#item([*Statistical computing.* R and Stan.])
+#item([*Open and reproducible research.* Git, GitHub, OSF, Quarto, and R Markdown.])
+
 #section([Professional Affiliations])
 
 Association for Psychological Science \
 Association for Behavior Analysis International \
 Society for the Quantitative Analyses of Behavior \
 American Psychological Association, Division 25 (Behavior Analysis)
-]
 ```

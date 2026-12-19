@@ -1,50 +1,52 @@
-
 ---
-title: "Haoran (Matt) Wan"
 pagetitle: "Haoran (Matt) Wan"
-subtitle: "Judgment and decision-making across the adult lifespan"
-comments: false
-
-image: "profile.jpg"
-image-alt: "Portrait of Haoran (Matt) Wan"
-
-extensions:
-  iconify:
-    set: "octicon"
-    size: "1.9em"
-    inline: true
-    mode: "svg"
-
-about:
-  template: jolla
-  image-width: 22em # Sized for comfortable scaling down to mobile
-  links:
-    - text: "{{< iconify academicons:google-scholar >}}"
-      aria-label: Google Scholar
-      href: https://scholar.google.com/citations?user=wOmVqukAAAAJ&hl=en
-    - text: "{{< iconify academicons:orcid >}}"
-      aria-label: ORCID
-      href: https://orcid.org/0000-0002-3434-3146
-    - text: "{{< iconify fa6-brands:github >}}"
-      aria-label: GitHub
-      href: https://github.com/haoranmattwan
-    - text: "{{< iconify academicons:cv >}}"
-      aria-label: Curriculum Vitae
-      href: cv.qmd
-    - text: "{{< iconify fa6-solid:envelope >}}"
-      aria-label: Email
-      href: mailto:haoran.wan@dukekunshan.edu.cn
-
+description: "Haoran (Matt) Wan directs the Behavioral Economics Laboratory at Duke Kunshan University. He studies how people make choices involving delay and uncertainty and how these choices differ across adulthood."
+image: assets/share/index.jpg
+image-alt: "Haoran (Matt) Wan, Assistant Professor of Behavioral Science at Duke Kunshan University"
+open-graph:
+  title: "Haoran (Matt) Wan"
+twitter-card:
+  title: "Haoran (Matt) Wan"
+include-in-header:
+  text: |
+    <link rel="canonical" href="https://haoranwan.com/">
+    <meta property="og:url" content="https://haoranwan.com/">
 page-layout: full
-
-execute:
-  echo: false
+toc: false
+comments: false
+aliases:
+  - about.html
+  - contact.html
 ---
 
-::: {.hero-intro}
+:::: {#about-me .home-profile}
 
-I am an Assistant Professor of Behavioral Science at Duke Kunshan University.
+::: {#contact .home-aside}
+<img src="assets/haoran-wan.webp" srcset="assets/haoran-wan-small.webp 360w, assets/haoran-wan.webp 832w" sizes="(max-width: 800px) clamp(136px, 36vw, 187px), (max-width: 960px) 272px, (max-width: 1127px) 29vw, 322px" alt="Portrait of Haoran (Matt) Wan" width="832" height="792" fetchpriority="high">
 
-Many financial and health decisions involve outcomes that are delayed, uncertain, or both.  I study how people value such outcomes, why younger and older adults value them differently, and how much of that difference reflects their financial circumstances.
+[haoran.wan@dukekunshan.edu.cn](mailto:haoran.wan@dukekunshan.edu.cn)
 
+- [Google Scholar](https://scholar.google.com/citations?user=wOmVqukAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0002-3434-3146)
+- [GitHub](https://github.com/haoranmattwan)
+- [CV](cv.qmd){aria-label="Curriculum vitae (CV)"}
 :::
+
+::: {.home-heading}
+[Duke Kunshan University]{.school}
+
+# Haoran (Matt) Wan {#haoran-wan .unnumbered}
+
+[Assistant Professor of Behavioral Science\
+Director, [Behavioral Economics Laboratory](lab.qmd)]{.roles}
+:::
+
+::: {.home-bio}
+My [research](research.qmd) examines how delay and uncertainty affect the subjective value of gains and losses. I am particularly interested in how accurately simple choices predict more complex decisions and whether the same principles govern choice across adulthood.
+
+I received my Ph.D. in Psychological & Brain Sciences from Washington University in St. Louis and my B.A. in Economics and Psychology from Reed College.
+
+I teach *Introduction to Behavioral Science* and *Institutions, Groups, and Society*.
+:::
+
+::::

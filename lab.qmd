@@ -1,0 +1,50 @@
+---
+pagetitle: "Behavioral Economics Laboratory"
+description: "Meet the undergraduate research assistants and the director of the Behavioral Economics Laboratory at Duke Kunshan University."
+image: assets/share/lab.jpg
+image-alt: "Behavioral Economics Laboratory, Haoran (Matt) Wan, Duke Kunshan University"
+open-graph:
+  title: "Behavioral Economics Laboratory | Haoran (Matt) Wan"
+twitter-card:
+  title: "Behavioral Economics Laboratory | Haoran (Matt) Wan"
+include-in-header:
+  text: |
+    <link rel="canonical" href="https://haoranwan.com/lab.html">
+    <meta property="og:url" content="https://haoranwan.com/lab.html">
+page-layout: full
+toc: false
+comments: false
+---
+
+::: {.lab-intro}
+[Duke Kunshan University]{.school}
+
+# Behavioral Economics Laboratory {#behavioral-economics-lab .unnumbered}
+
+We study how people make decisions involving time and uncertainty. We are particularly interested in when and why younger and older adults make different choices.
+:::
+
+## Undergraduate Research Assistants {#undergraduate-research-assistants .lab-section .lab-students}
+
+<!-- For an optional portrait, place an image before the name as in the director's entry. -->
+
+- **Xuemeng Ang** [Class of 2029 [Behavioral Science (Psychology)]{.lab-program}]{.lab-details}
+- **Yanshu Hu** [Class of 2030 [Behavioral Science]{.lab-program}]{.lab-details}
+- **Shenshen Huang** [Class of 2030 [Behavioral Science]{.lab-program}]{.lab-details}
+- **Xinyu Huang** [Class of 2030 [Behavioral Science]{.lab-program}]{.lab-details}
+- **Yijing Li** [Class of 2029 [Behavioral Science (Psychology)]{.lab-program}]{.lab-details}
+- **Yijia Ma** [Class of 2029 [Behavioral Science (Psychology)]{.lab-program}]{.lab-details}
+- **Fanhui Wei** [Class of 2028 [Behavioral Science (Psychology)]{.lab-program}]{.lab-details}
+
+## Lab Director {#lab-director .lab-section}
+
+<img src="assets/haoran-wan-small.webp" alt="Portrait of Haoran (Matt) Wan" width="360" height="343" loading="lazy" decoding="async"> **Haoran (Matt) Wan** [Assistant Professor of Behavioral Science]{.lab-details}
+
+## The Immediate Rewards Committee {#immediate-rewards-committee .lab-section .lab-committee}
+
+*One treat now or two treats later?*
+
+- <img src="assets/yuumi.webp" alt="Yuumi, a brown and white cat, licking a raised paw" width="1254" height="1254" loading="lazy" decoding="async"> **Yuumi** *Committee Member*
+- <img src="assets/san-bao.webp" alt="San Bao, a gray and white cat, sitting on a bed and looking at the camera" width="1122" height="1402" loading="lazy" decoding="async"> **San Bao** *Committee Member*
+
+*The committee unanimously recommends one treat now and two treats later.*

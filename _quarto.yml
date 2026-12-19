@@ -1,9 +1,14 @@
-
 project:
   type: website
+  # Home owns both old URLs through its aliases. Keep their source out of search and the sitemap.
+  render:
+    - "*.qmd"
+    - "!about.qmd"
+    - "!contact.qmd"
   resources:
     - "profile.jpg"
     - "assets/*"
+    - "fonts/eb-garamond/OFL.txt"
     - "*.pdf"
 
 lang: en
@@ -11,38 +16,37 @@ lang: en
 website:
   title: "Haoran (Matt) Wan"
   site-url: "https://haoranwan.com"
-  description: "Haoran (Matt) Wan, Assistant Professor of Behavioral Science at Duke Kunshan University, studies age-related differences in decision-making and discounting."
-  favicon: "assets/icon.jpg"
+  description: "Haoran (Matt) Wan, Assistant Professor of Behavioral Science at Duke Kunshan University, studies decision-making, discounting, and aging."
+  favicon: "assets/favicon.png"
   open-graph: true
-  twitter-card: true
+  twitter-card:
+    card-style: summary_large_image
 
   # --- Navigation Bar ---
   navbar:
-    title: "Haoran Wan"
-    logo: "assets/logo.jpg"
-    logo-alt: "Haoran Wan logo"
+    title: "Behavioral Economics Laboratory"
+    background: white
+    foreground: "#191b1e"
     right:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
       - href: research.qmd
         text: Research
       - href: publications.qmd
         text: Publications
+      - href: lab.qmd
+        text: Lab
       - href: cv.qmd
         text: CV
-      - href: contact.qmd
-        text: Contact
 
   page-footer:
-    left: >-
-     &#169; 2026 Haoran Wan &#8729; Built with [Quarto](https://quarto.org)
+    left: "© 2026 Haoran Wan"
+    right: "[haoran.wan@dukekunshan.edu.cn](mailto:haoran.wan@dukekunshan.edu.cn)"
 
 # --- Site-wide Formatting ---
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, _dku.scss]
     mainfont: "EB Garamond"
     sansfont: "EB Garamond"
     monofont: "EB Garamond"
