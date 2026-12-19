@@ -1,27 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://haoranwan.com/cv.html</loc>
-    <lastmod>2026-06-30T23:49:47.000Z</lastmod>
+    <loc>https://haoranwan.com/research.html</loc>
+    <lastmod>2026-12-19T15:03:54.891Z</lastmod>
   </url>
   <url>
-    <loc>https://haoranwan.com/about.html</loc>
-    <lastmod>2026-10-03T03:33:36.734Z</lastmod>
+    <loc>https://haoranwan.com/lab.html</loc>
+    <lastmod>2026-12-19T14:10:51.678Z</lastmod>
+  </url>
+  <url>
+    <loc>https://haoranwan.com/cv.html</loc>
+    <lastmod>2026-12-19T14:10:51.678Z</lastmod>
   </url>
   <url>
     <loc>https://haoranwan.com/index.html</loc>
-    <lastmod>2026-10-03T03:14:33.024Z</lastmod>
-  </url>
-  <url>
-    <loc>https://haoranwan.com/research.html</loc>
-    <lastmod>2026-10-03T03:57:50.805Z</lastmod>
-  </url>
-  <url>
-    <loc>https://haoranwan.com/contact.html</loc>
-    <lastmod>2026-10-03T05:07:17.938Z</lastmod>
+    <lastmod>2026-12-19T14:10:51.678Z</lastmod>
   </url>
   <url>
     <loc>https://haoranwan.com/publications.html</loc>
-    <lastmod>2026-10-03T03:57:50.804Z</lastmod>
+    <lastmod>2026-12-19T14:10:51.678Z</lastmod>
   </url>
 </urlset>

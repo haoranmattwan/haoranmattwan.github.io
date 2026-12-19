@@ -1,265 +1,829 @@
-/* css styles */
+/* EB Garamond is bundled with the CV. Serve it locally on the website too. */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-Regular.woff2") format("woff2");
+}
 
-/* Load EB Garamond as a webfont; without this, visitors without the font
-   installed locally fall back to a generic serif. */
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-Italic.woff2") format("woff2");
+}
 
-/* ---------------------------------------------------------------------------
-   Brand palette — mirrors the CV (Typst): navy headings, royal-blue links,
-   hairline rules. Keeping site and CV on one palette is deliberate.
-   --------------------------------------------------------------------------- */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-SemiBold.woff2") format("woff2");
+}
+
+/* Compact Latin fonts cover the current pages. Keep the full faces for other scripts. */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-Regular-Latin.woff2") format("woff2");
+  unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-Italic-Latin.woff2") format("woff2");
+  unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/web/EBGaramond-SemiBold-Latin.woff2") format("woff2");
+  unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+FEFF, U+FFFD;
+}
+
 :root {
-  --brand-navy: #012169;   /* headings, section titles (CV navy) */
-  --brand-royal: #00539b;  /* links and badges (CV link blue) */
-  --brand-ink: #191b1e;    /* body text (CV body color) */
-  --brand-muted: #595959;  /* secondary text; AA contrast on #ebebeb */
-  --brand-rule: #d9d9d9;   /* hairline rules */
+  --brand-blue: #003399;
+  --brand-green: #006633;
+  --brand-ink: #191b1e;
+  --brand-muted: #595959;
+  --brand-rule: #d9d9d9;
 }
 
 body {
-  font-family: 'EB Garamond', serif;
+  font-family: "EB Garamond", Georgia, serif;
   font-size: 14pt;
-  background-color: #ebebeb;
+  background-color: #fff;
   color: var(--brand-ink);
 }
 
-/* Headings and content links: one palette across site and CV */
 main h1, main h2, main h3, main h4,
 .quarto-title .title {
-  color: var(--brand-navy);
+  color: var(--brand-blue);
 }
+
 main a {
-  color: var(--brand-royal);
-}
-main a:hover {
-  color: var(--brand-navy);
+  color: var(--brand-blue);
+  text-underline-offset: .17em;
 }
 
-/* ---------------------------------------------------------------------------
-   Navbar
-   --------------------------------------------------------------------------- */
-.navbar-brand {
-  font-family: 'EB Garamond', serif;
-  font-size: 1.15em;
-  font-weight: 400;
+main a:hover,
+.nav-footer a:hover {
+  color: var(--brand-green);
 }
 
-.navbar-nav .nav-link {
-  font-family: 'EB Garamond', serif;
-  font-size: 1.15em;
-  font-weight: 400;
-  color: #495057; /* darkened for WCAG AA contrast on #ebebeb */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 4px;
 }
 
-.navbar-nav .nav-link.active {
-  font-weight: 400;
-  color: #000000 !important;
+/* Header and footer */
+#quarto-header .navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #e6e9ed;
+  padding-block: .85rem;
 }
 
-.navbar {
-  background-color: #ebebeb;
-  border-bottom: none;
-  box-shadow: none;
+#quarto-header .navbar-container,
+.nav-footer {
+  max-width: 73rem;
+  margin-inline: auto;
 }
 
-.navbar-brand-logo {
-  width: auto;
-  margin-right: 10px;
-}
-
-/* ---------------------------------------------------------------------------
-   About / home (jolla + trestles templates)
-   --------------------------------------------------------------------------- */
-.quarto-about-jolla {
-  display: flex;
-  flex-direction: column;
+#quarto-header .navbar-brand {
+  display: inline-flex;
   align-items: center;
-  text-align: center;
-}
-
-.quarto-about-jolla .about-entity {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Home: constrain the intro paragraphs to a narrower, centered column */
-.hero-intro {
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
-  align-self: center; /* center within the flex parent jolla uses */
-  text-align: center;
-}
-
-/* Keep the social icons in a row; allow wrapping on very small screens */
-.about-links {
-  display: flex !important;
-  flex-direction: row !important;
-  justify-content: center !important;
-  flex-wrap: wrap !important; /* wrap prevents overflow on narrow phones */
-  gap: 15px;
-}
-
-@media (max-width: 768px) {
-  .about-links {
-    margin-top: 1em;
-    width: 100%;
-  }
-}
-
-/* Scale the profile image down on small screens so it never overflows */
-@media (max-width: 576px) {
-  .quarto-about-jolla .about-image,
-  .quarto-about-trestles .about-image {
-    max-width: 70% !important;
-    height: auto !important;
-  }
-}
-
-.about-trestles .title {
-  font-size: 2.0em;
-}
-
-.quarto-about-trestles .about-title {
-  font-size: 1.75em;
-}
-
-#title-block-header.quarto-title-block.default .quarto-title .subtitle {
-  font-size: 1em;
-  color: #595959; /* darkened for WCAG AA contrast on #ebebeb */
-}
-
-/* ---------------------------------------------------------------------------
-   Shared content helpers
-   --------------------------------------------------------------------------- */
-
-/* Constrain wide (page-layout: full) pages to a readable measure */
-.page-wrap {
-  max-width: 1060px;
-  margin: 0 auto;
-}
-
-/* Reference lists (Publications / Research): hanging indent + small gap */
-.hanging-indent p {
-  margin-bottom: 0.6em;
-  padding-left: 2em;
-  text-indent: -2em;
-}
-
-/* Paper / Code / Data links rendered as small outlined badges */
-a.pub-badge {
-  display: inline-block;
-  font-size: 0.72em;
+  min-height: 2.45rem;
+  font-family: "EB Garamond", Georgia, serif;
+  color: var(--brand-blue);
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  line-height: 1.45;
-  padding: 0.02em 0.55em;
-  border: 1px solid var(--brand-royal);
-  border-radius: 4px;
-  color: var(--brand-royal);
-  text-decoration: none;
-  text-indent: 0;            /* neutralize hanging-indent inside refs */
-  margin-right: 0.3em;
-  white-space: nowrap;
-}
-a.pub-badge:hover,
-a.pub-badge:focus {
-  background-color: var(--brand-royal);
-  color: #ffffff;
+  font-size: clamp(1.33rem, 2.07vw, 1.61rem);
+  line-height: 1.16;
+  letter-spacing: -.012em;
+  white-space: normal;
+  text-wrap: balance;
 }
 
-/* ---------------------------------------------------------------------------
-   Publications page
-   --------------------------------------------------------------------------- */
-.pub-legend {
-  display: block;
+#quarto-header .navbar-title {
+  color: inherit;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+#quarto-header .navbar-brand:hover {
+  color: var(--brand-green);
+}
+
+#quarto-header .navbar-nav {
+  column-gap: 1rem;
+}
+
+#quarto-header .navbar .nav-link {
+  color: var(--brand-ink);
+  font-size: 1.2rem;
+}
+
+#quarto-header .navbar .nav-link:hover,
+#quarto-header .navbar .nav-link.active {
+  color: var(--brand-blue);
+}
+
+#quarto-header .nav-link.active .menu-text {
+  border-bottom: 2px solid var(--brand-green);
+  padding-bottom: .18em;
+}
+
+footer.footer {
+  border-top: 1px solid #e6e9ed;
+}
+
+.nav-footer {
+  padding-block: 1rem;
   color: var(--brand-muted);
-  font-size: 0.95em;
-  margin: 0.8rem 0 1.4rem;
+  font-size: 1rem;
+  min-height: 0;
 }
 
-h3.pub-year {
-  font-size: 1.12em;
-  font-weight: 600;
-  margin-top: 1.7rem;
-  margin-bottom: 0.9rem;
+.nav-footer .nav-footer-center:not(:has(*)) {
+  display: none;
 }
 
-/* ---------------------------------------------------------------------------
-   Research page — numbered area cards
-   --------------------------------------------------------------------------- */
-.research-lede {
-  max-width: 50em;
-  margin-bottom: 1.6rem;
+.nav-footer .nav-footer-left,
+.nav-footer .nav-footer-right {
+  margin: 0;
+  font-size: .9rem;
 }
 
-.research-area {
-  background: #ffffff;
-  border: 1px solid var(--brand-rule);
-  border-radius: 8px;
-  padding: 1.6rem 1.8rem 1.1rem;
-  margin: 0 0 1.7rem;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+.nav-footer a {
+  color: var(--brand-muted);
+  text-underline-offset: .15em;
 }
 
-@media (max-width: 576px) {
-  .research-area {
-    padding: 1.1rem 1.15rem 0.8rem;
-  }
+/* Home and shared page typography */
+main:has(.home-profile) {
+  margin-bottom: 1.5rem;
 }
 
-.research-area .area-head {
-  border-bottom: 1px solid var(--brand-rule);
-  padding-bottom: 0.65rem;
-  margin-bottom: 1.1rem;
+.home-profile {
+  display: grid;
+  grid-template-columns: minmax(16rem, 30%) minmax(0, 1fr);
+  grid-template-areas:
+    "aside heading"
+    "aside bio";
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(2.5rem, 6vw, 5.5rem);
+  max-width: 63rem;
+  margin: clamp(1.5rem, 7vh, 6rem) auto 0;
 }
 
-.research-area .area-head p {
+.home-aside {
+  grid-area: aside;
+  align-self: start;
+  padding-top: .5rem;
+  text-align: center;
+  font-size: clamp(.98rem, 1.3vw, 1.08rem);
+  line-height: 1.45;
+}
+
+.home-aside p,
+.home-bio p:last-child {
   margin: 0;
 }
 
-.research-area .area-head h2 {
-  margin: 0.1rem 0 0.25rem;
-  padding-bottom: 0;
-  border-bottom: none; /* the .area-head rule replaces Quarto's h2 border */
-  font-size: 1.45em;
-}
-
-.area-eyebrow {
+.home-aside img {
   display: block;
-  font-size: 0.76em;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--brand-royal);
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1.15rem;
 }
 
-.area-question {
+.home-bio {
+  grid-area: bio;
+}
+
+.home-bio,
+.research-intro,
+.publications-intro,
+.lab-intro,
+.cv-intro,
+section.research-theme,
+section.publication-section,
+section.lab-section {
+  font-size: clamp(1.2rem, 1.48vw, 1.34rem);
+  line-height: 1.48;
+}
+
+.home-heading h1,
+.research-intro h1,
+.publications-intro h1,
+.lab-intro h1,
+.cv-intro h1 {
+  font-size: clamp(2.6rem, 4.1vw, 3.55rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -.025em;
+  margin: 0 0 1.25rem;
+}
+
+.home-bio p,
+.lab-intro p,
+.research-intro p,
+.research-theme p {
+  margin: 0 0 .92em;
+  text-wrap: pretty;
+}
+
+.home-heading {
+  grid-area: heading;
+}
+
+.home-heading p,
+.lab-intro p:has(> .school) {
+  margin: 0;
+}
+
+.school {
   display: block;
-  font-style: italic;
-  color: var(--brand-muted);
-}
-
-/* Selected-works column: left hairline echoes the CV's entry rule */
-.selected-works h3 {
-  font-size: 0.78em;
+  color: var(--brand-green);
+  font-size: clamp(.86rem, 1.08vw, .99rem);
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: .128em;
   text-transform: uppercase;
+  line-height: 1.4;
+  margin-bottom: .43rem;
+}
+
+.home-heading h1 {
+  margin-bottom: .6rem;
+}
+
+.roles {
+  display: block;
+  font-size: clamp(1.18rem, 1.55vw, 1.38rem);
+  line-height: 1.36;
+  margin-bottom: 1.38rem;
+}
+
+.roles a,
+.home-aside a,
+.home-bio a,
+.selected-publications a,
+.publications-intro a,
+.cv-intro a,
+.publication-section a {
+  text-decoration-thickness: 1px;
+  text-decoration-color: #8fa8d3;
+  overflow-wrap: anywhere;
+}
+
+.home-aside a {
+  display: inline-block;
+  padding-block: .22rem;
+}
+
+.home-aside ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: .15rem 0 0;
+}
+
+.home-aside li + li::before {
+  content: "·";
   color: var(--brand-muted);
-  margin: 0.2rem 0 0.8rem;
+  margin-inline: .3em;
 }
 
-.selected-works p {
-  font-size: 0.93em;
-}
-
-@media (min-width: 768px) {
-  .selected-works {
-    border-left: 1px solid var(--brand-rule);
-    padding-left: 1.4rem;
+@media (max-width: 991.98px) {
+  #quarto-header .navbar {
+    padding-block: .45rem;
   }
+
+  #quarto-header .navbar-brand-container {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    margin-inline: 0 !important;
+    justify-content: center;
+    text-align: center;
+  }
+
+  #quarto-header .navbar-brand {
+    margin: 0;
+    padding-block: .15rem;
+    max-width: none !important;
+    min-height: 2rem;
+    font-size: clamp(.94rem, 4.53vw, 1.28rem);
+    line-height: 1.09;
+  }
+
+  #quarto-header .navbar-toggler:focus {
+    box-shadow: none;
+  }
+
+  #quarto-header .navbar-toggler:focus-visible {
+    outline: 2px solid var(--brand-green);
+  }
+
+  #quarto-header .navbar .nav-link {
+    padding-block: .58rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .home-profile {
+    max-width: 36rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "heading" "aside" "bio";
+    margin-block: 1rem 0;
+  }
+
+  .home-aside {
+    margin: 0 auto 1.1rem;
+    font-size: clamp(.94rem, 4.4vw, 1.07rem);
+    padding: 0;
+  }
+
+  .home-heading h1,
+  .research-intro h1,
+  .publications-intro h1,
+  .lab-intro h1,
+  .cv-intro h1 {
+    text-align: center;
+    font-size: clamp(2rem, 9.8vw, 2.8rem);
+    margin-bottom: 1.1rem;
+  }
+
+  .school,
+  .roles {
+    text-align: center;
+  }
+
+  .school {
+    font-size: clamp(.71rem, 3.5vw, .86rem);
+    letter-spacing: .12em;
+    margin-bottom: .38rem;
+  }
+
+  .home-heading h1 {
+    margin-bottom: .52rem;
+  }
+
+  .roles {
+    font-size: clamp(.94rem, 4.65vw, 1.16rem);
+    margin-bottom: 1.13rem;
+    line-height: 1.42;
+    text-wrap: balance;
+  }
+
+  .home-aside img {
+    width: clamp(8rem, 36vw, 11rem);
+    margin-bottom: .7rem;
+  }
+
+  .home-bio,
+  .research-intro,
+  .publications-intro,
+  .lab-intro,
+  .cv-intro,
+  section.research-theme,
+  section.publication-section,
+  section.lab-section {
+    font-size: 1.13rem;
+  }
+
+  .nav-footer {
+    row-gap: .25rem;
+  }
+
+  .home-aside a {
+    padding-block: .34rem;
+  }
+}
+
+/* Leave space for the menu and search controls beside the laboratory name. */
+@media (max-width: 430px) {
+  #quarto-header .navbar {
+    padding-inline: clamp(.46rem, 15vw - 40px, 1.5rem);
+  }
+
+  #quarto-header .navbar-container {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 354px) {
+  .roles {
+    letter-spacing: -.012em;
+  }
+
+  .lab-intro h1 {
+    font-size: clamp(1.8rem, 9.25vw, 2rem);
+  }
+}
+
+/* Research, Publications, Lab, and CV */
+.research-intro,
+.publications-intro,
+.lab-intro,
+.cv-intro,
+section.research-theme,
+section.publication-section,
+section.lab-section {
+  max-width: 63rem;
+  margin-inline: auto;
+}
+
+.research-intro,
+.publications-intro,
+.lab-intro,
+.cv-intro {
+  margin-top: clamp(1.5rem, 7vh, 6rem);
+}
+
+.research-intro p,
+.lab-intro p {
+  max-width: 46rem;
+}
+
+section.research-theme,
+section.publication-section,
+section.lab-section {
+  margin-top: 2.15rem;
+}
+
+.research-theme h2,
+.publication-section h2,
+.lab-section h2 {
+  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+  margin: 0 0 .5rem;
+  padding: 0;
+  border: 0;
+}
+
+.research-theme > p {
+  margin-bottom: .7em;
+  text-wrap: balance;
+}
+
+.research-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Keep older bookmarks visible below the fixed navigation. */
+.research-copy,
+.research-copy [id] {
+  scroll-margin-top: 6rem;
+}
+
+section.selected-publications {
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  line-height: 1.4;
+  margin-top: .2rem;
+}
+
+.selected-publications h3 {
+  font-size: 1.05em;
+  font-weight: 600;
+  color: var(--brand-ink);
+  margin: 0 0 .55rem;
+}
+
+.selected-publications ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.selected-publications li + li {
+  margin-top: .85rem;
+}
+
+.selected-publications li a {
+  display: block;
+  width: fit-content;
+  text-wrap: balance;
+}
+
+.selected-publications .authors {
+  color: var(--brand-muted);
+}
+
+@media (min-width: 992px) {
+  section.research-theme {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 30%;
+    column-gap: clamp(2.5rem, 6vw, 5.5rem);
+  }
+
+  .research-theme h2,
+  .research-theme > p {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .research-intro,
+  .publications-intro,
+  .lab-intro,
+  .cv-intro,
+  section.research-theme,
+  section.publication-section,
+  section.lab-section {
+    max-width: 40rem;
+  }
+
+  section.selected-publications {
+    margin-top: 1.15rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .research-intro,
+  .publications-intro,
+  .lab-intro,
+  .cv-intro,
+  section.research-theme,
+  section.publication-section,
+  section.lab-section {
+    max-width: 36rem;
+  }
+
+  .research-intro,
+  .publications-intro,
+  .lab-intro,
+  .cv-intro {
+    margin-top: 1rem;
+  }
+}
+
+/* Publications */
+.publications-intro p {
+  margin: 0;
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+}
+
+.publication-section ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.publication-section li {
+  padding-left: 1.1em;
+  text-indent: -1.1em;
+  text-wrap: pretty;
+}
+
+.publication-section li + li {
+  margin-top: .92em;
+}
+
+.publication-section strong {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+section.pub-year {
+  margin-top: 1.65rem;
+}
+
+h3.pub-year {
+  margin: 0 0 .8rem;
+  font-size: 1.19em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.pub-resources {
+  display: flex;
+  align-items: baseline;
+  gap: .4em;
+  margin-top: .12rem;
+  color: var(--brand-muted);
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  text-indent: 0;
+  line-height: 1.45;
+}
+
+.pub-resources a {
+  padding-block: .12rem;
+}
+
+#dissertation-thesis > ul {
+  margin-top: 1.15rem;
+}
+
+@media (max-width: 800px) {
+  .publications-intro p,
+  .cv-intro p {
+    text-align: center;
+  }
+
+  .publication-section li {
+    padding: 0;
+    text-indent: 0;
+  }
+
+  .pub-resources a {
+    padding-block: .25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  section.publication-section {
+    --year-column: clamp(5rem, 6vw, 5.5rem);
+    --year-gap: clamp(1rem, 2vw, 2rem);
+  }
+
+  section.pub-year {
+    display: grid;
+    align-items: start;
+    grid-template-columns: var(--year-column) minmax(0, 1fr);
+    column-gap: var(--year-gap);
+    margin-top: 1.85rem;
+  }
+
+  #dissertation-thesis > ul {
+    margin-left: calc(var(--year-column) + var(--year-gap));
+  }
+}
+
+/* Behavioral Economics Laboratory */
+.lab-intro h1 {
+  margin-bottom: .86rem;
+  text-wrap: balance;
+}
+
+.lab-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lab-section strong {
+  font-weight: 600;
+}
+
+.lab-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.lab-students ul {
+  display: grid;
+  row-gap: 1.15rem;
+  margin-top: 1.1rem;
+}
+
+/* The first column collapses when a member has no photo. */
+.lab-students li,
+#lab-director > p {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: center;
+  line-height: 1.36;
+}
+
+.lab-students img,
+#lab-director img {
+  grid-area: 1 / 1 / 3 / 2;
+  width: 4.5rem;
+  margin-right: 1rem;
+  align-self: center;
+}
+
+.lab-students strong,
+#lab-director strong {
+  grid-column: 2;
+  align-self: end;
+}
+
+.lab-details,
+.lab-committee li em {
+  color: var(--brand-muted);
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  text-wrap: pretty;
+}
+
+.lab-details {
+  grid-column: 2;
+  align-self: start;
+  margin-top: .12em;
+}
+
+/* Keep each program together on narrow phones and beside optional portraits. */
+.lab-students .lab-details {
+  container-type: inline-size;
+}
+
+.lab-program::before {
+  content: "· ";
+}
+
+@container (max-width: 18.5rem) {
+  .lab-program {
+    display: block;
+  }
+
+  .lab-program::before {
+    content: none;
+  }
+}
+
+#lab-director > p {
+  margin: 1.1rem 0 0;
+}
+
+#lab-director img,
+.lab-committee img {
+  border-radius: 50%;
+}
+
+#lab-director img {
+  width: clamp(5rem, 16vw, 10rem);
+  margin-right: clamp(1rem, 2vw, 1.6rem);
+}
+
+.lab-committee p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.lab-committee ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 10rem));
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin-block: 1.3rem;
+}
+
+.lab-committee li {
+  text-align: center;
+  line-height: 1.35;
+}
+
+.lab-committee img {
+  margin-bottom: .6rem;
+}
+
+.lab-committee li em {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .lab-students ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(1.5rem, 4vw, 4rem);
+  }
+}
+
+/* Curriculum Vitae */
+.cv-intro p {
+  margin: 0;
+  color: var(--brand-muted);
+}
+
+.cv-links {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .55em;
+  margin-top: .3rem;
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+}
+
+.cv-links a {
+  padding-block: .25rem;
+}
+
+.cv-intro iframe {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  margin-top: 1.25rem;
+  border: 0;
 }
