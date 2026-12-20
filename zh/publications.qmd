@@ -1,0 +1,30 @@
+---
+pagetitle: "学术论文 | 万浩然"
+description: "本页收录万浩然经同行评议发表的期刊论文，以及博士和硕士学位论文，并提供相关分析代码和研究数据的获取方式。"
+image: ../assets/share/zh-publications.jpg
+image-alt: "学术论文，万浩然，昆山杜克大学"
+open-graph:
+  title: "学术论文 | 万浩然"
+twitter-card:
+  title: "学术论文 | 万浩然"
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/publications.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/publications.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/publications.html">
+    <link rel="canonical" href="https://haoranwan.com/zh/publications.html">
+    <meta property="og:url" content="https://haoranwan.com/zh/publications.html">
+page-layout: full
+toc: false
+comments: false
+filters:
+  - ../_includes/publications-zh.lua
+---
+
+::: {.publications-intro}
+# 学术论文 {#publications .unnumbered}
+
+[Google Scholar](https://scholar.google.com/citations?user=wOmVqukAAAAJ&hl=en){lang=en aria-label="万浩然的 Google Scholar 主页"}
+:::
+
+{{< include ../_includes/publications.md >}}

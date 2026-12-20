@@ -9,6 +9,9 @@ twitter-card:
   title: "Behavioral Economics Laboratory | Haoran (Matt) Wan"
 include-in-header:
   text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/lab.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/lab.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/lab.html">
     <link rel="canonical" href="https://haoranwan.com/lab.html">
     <meta property="og:url" content="https://haoranwan.com/lab.html">
 page-layout: full
@@ -21,12 +24,16 @@ comments: false
 
 # Behavioral Economics Laboratory {#behavioral-economics-lab .unnumbered}
 
-We study how people make decisions involving time and uncertainty. We are particularly interested in when and why younger and older adults make different choices.
+We use behavioral experiments and mathematical models to study how the timing and likelihood of gains and losses influence people’s choices.
+
+How well do the principles governing simple choices explain and predict more complex decisions? When and why do younger and older adults choose differently?
 :::
 
 ## Undergraduate Research Assistants {#undergraduate-research-assistants .lab-section .lab-students}
 
-<!-- For an optional portrait, place an image before the name as in the director's entry. -->
+<!-- Each entry can include either or both of the following on the same line.
+     Before the name, add a portrait using the director's <img> format below.
+     After the class and program, add [Self-introduction]{.lab-bio}. -->
 
 - **Xuemeng Ang** [Class of 2029 [Behavioral Science (Psychology)]{.lab-program}]{.lab-details}
 - **Yanshu Hu** [Class of 2030 [Behavioral Science]{.lab-program}]{.lab-details}

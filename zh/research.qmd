@@ -1,0 +1,114 @@
+---
+pagetitle: "研究方向 | 万浩然"
+description: "万浩然研究延迟和不确定性如何影响人们的选择，并探讨年轻人与老年人在决策上的差异及其成因。"
+image: ../assets/share/zh-research.jpg
+image-alt: "研究方向，万浩然，昆山杜克大学"
+open-graph:
+  title: "研究方向 | 万浩然"
+twitter-card:
+  title: "研究方向 | 万浩然"
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/research.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/research.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/research.html">
+    <link rel="canonical" href="https://haoranwan.com/zh/research.html">
+    <meta property="og:url" content="https://haoranwan.com/zh/research.html">
+page-layout: full
+toc: false
+comments: false
+---
+
+::: {.research-intro}
+# 研究方向 {#research .unnumbered}
+
+我研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。我尤其关注心理学中的*折扣*（[discounting]{lang=en}）现象。一般而言，一项收益或损失发生的时间越晚，或发生的可能性越小，它对人们当下决策的影响就越小。
+:::
+
+:::: {.research-theme}
+## 从简单选择到复杂决策 {#fundamental-principles}
+
+*从相对简单的选择中发现的规律，能在多大程度上解释和预测更复杂的决策？*
+
+::: {#multiattribute .research-copy}
+为了理解人们如何做出决策，我们往往从简化现实生活中的选择情境入手。在实验中，我们可以一次只改变一个条件，分别考察收益或损失的大小、发生的时间和发生的可能性如何影响人们的选择。我们也可以在其他条件相同的情况下，比较人们面对收益和损失时的选择有何不同。
+
+当人们需要同时考虑多个因素时，原有的规律在多大程度上仍然适用？我和同事们发现，即使一笔钱确定能拿到，人们是否愿意等待，有时也取决于他们在其他选择中面临的不确定性。
+
+在许多关乎财务和健康的重要决策中，一个决定往往会带来一系列收益和损失，而这些得失发生的时间和可能性又各不相同。要预测人们最终会如何选择，我们需要对其中的每一项得失了解多少？
+
+我们实验室关注的是从简单选择中发现的规律在什么情况下足以解释复杂决策，以及为什么这些规律有时会失效。我们还进一步探究这些规律的适用范围如何因人、因情境而异。
+:::
+
+### 代表性论文 {#fundamental-principles-publications .selected-publications}
+
+::: {lang=en}
+{{< include ../_includes/fundamental-publications.md >}}
+:::
+::::
+
+:::: {.research-theme}
+## 决策中的年龄差异 {#age-differences}
+
+*年轻人和老年人在什么情况下会做出不同的选择？这些差异又是如何产生的？*
+
+::: {#lifespan .research-copy}
+人们愿意为一份回报等待多久、愿意承担多大的财务风险、是否倾向于推迟付款，都可能因年龄而异。然而，这些差异背后的原因未必显而易见。例如，同样是希望早些拿到一笔钱，有人是因为更看重眼前的收益，有人是为了避免等待带来的额外经济负担，还有人则是因为不确定自己将来能否拿到这笔钱。
+
+我们的研究发现，与年轻人相比，老年人对延迟收益和延迟损失的折扣程度通常较低，对不确定收益的折扣程度则往往较高。对于不确定损失，我们没有发现折扣程度上存在显著的年龄差异。
+
+我们实验室进一步探讨个人特征、经济状况以及决策本身的特点如何影响这些年龄差异。
+
+面对同一项收益或损失，年轻人和老年人可能会有不同的评价。当一项决策涉及多项得失时，仅凭这些评价上的差异，我们能在多大程度上预测他们在选择上的差异？在什么情况下，我们还需要了解他们综合考虑各项得失的方式有何不同？
+:::
+
+### 代表性论文 {#age-differences-publications .selected-publications}
+
+::: {lang=en}
+{{< include ../_includes/age-publications.md >}}
+:::
+::::
+
+:::: {.research-theme}
+## 折扣的测量 {#measurement}
+
+*采用不同的方法测量折扣，所反映的个体差异是否一致？*
+
+::: {.research-copy}
+要理解决策中的个体差异和群体差异，首先需要了解研究结论在多大程度上取决于所采用的测量方法。
+
+我和同事们将实验中常用的金额调整法与两份问卷进行了比较。这两份问卷分别用于测量人们对延迟收益和延迟损失的折扣程度。研究结果表明，无论考察的是收益还是损失，不同测量方法和指标所反映的个体差异都具有较高的一致性。
+
+在此基础上，我们还开发了这两份问卷的简版。简版问卷的信度和效度与原版相当，作答时间则缩短了约三分之一。
+:::
+
+### 代表性论文 {#measurement-publications .selected-publications}
+
+::: {lang=en}
+{{< include ../_includes/measurement-publications.md >}}
+:::
+::::
+
+:::: {.research-theme}
+## 动物的选择行为与强化作用 {#foundations}
+
+*选择行为的基本规律在多大程度上适用于不同的物种和不同类型的奖励？*
+
+::: {.research-copy}
+与人类决策研究相比，动物实验往往能更精确地控制影响选择的各种因素，为检验选择行为的基本规律及其适用范围提供了有利条件。
+
+在与同事合作开展的实验中，我们让大鼠在获取食物和接触同伴之间做出选择。通过分别改变获得这两种奖励所需付出的努力，我们考察了大鼠对食物和社交接触的需求如何随之变化。我们发现，当获取食物变得更加费力时，大鼠会更频繁地寻求与同伴接触的机会。
+
+我们还通过鸽子实验，考察了获得食物的可能性如何影响食物对鸽子的价值。在另一项研究中，我们让鸽子用代币兑换食物，探究哪些因素会影响它们在兑换前积攒的代币数量。
+:::
+
+### 代表性论文 {#foundations-publications .selected-publications}
+
+::: {lang=en}
+{{< include ../_includes/animal-publications.md >}}
+:::
+::::
+
+::: {.research-intro .mt-4}
+完整的论文列表、分析代码及研究数据的获取方式，请参见[学术论文](https://haoranwan.com/zh/publications.html)。
+:::

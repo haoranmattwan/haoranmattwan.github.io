@@ -408,7 +408,8 @@
 #set text(font: "EB Garamond", size: 11pt, fill: black)
 // Body text, lists, and dated entries use the same spacing throughout.
 #let paragraph-gap = 0.92em
-#set par(justify: false, leading: 0.7em, spacing: paragraph-gap)
+#let body-leading = 0.7em
+#set par(justify: false, leading: body-leading, spacing: paragraph-gap)
 #set block(spacing: paragraph-gap)
 #show link: set text(fill: navy)
 
@@ -611,32 +612,38 @@
 
 #section([Teaching])
 
-#institution([Duke Kunshan University], [Kunshan,~Jiangsu,~China])
+#[
+  // Keep the roles flush left and indent every course by the usual 0.3 in.
+  #set block(spacing: body-leading)
+  #let course(date, body) = entry(date, [#h(0.3in)#body], date-width: auto)
 
-#entry([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 101: _Introduction to Behavioral Science_], date-width: auto)
-#entry([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 202: _Institutions, Groups, and Society_], date-width: auto)
+  #institution([Duke Kunshan University], [Kunshan,~Jiangsu,~China])
 
-#institution([Washington University in St. Louis], [St.~Louis,~MO,~USA])
+  #course([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 101: _Introduction to Behavioral Science_])
+  #course([Fall~2026, Spring~2027 _(scheduled)_], [BEHAVSCI 202: _Institutions, Groups, and Society_])
 
-#block(sticky: true)[Graduate Teaching Assistant]
-#entry([Spring 2025], [#h(0.3in)PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
+  #institution([Washington University in St. Louis], [St.~Louis,~MO,~USA])
 
-#block(sticky: true)[Lecturer]
-#entry([Fall 2024], [#h(0.3in)PSYCH 102: _First-Year Opportunity: Contemporary Issues in Psychology_])
+  #block(sticky: true)[Graduate Teaching Assistant]
+  #course([Spring 2025], [PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
 
-#block(sticky: true)[Assistant to Instructor]
-#entry([Spring 2024], [#h(0.3in)PSYCH 3890: _Advanced Psychological Statistics_ (S. Cooper & J. Jackson)])
-#entry([Fall 2022, Fall 2023], [#h(0.3in)PSYCH 361: _Psychology of Learning_ (L. Green)], date-width: auto)
-#entry([Spring 2023], [#h(0.3in)PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
+  #block(sticky: true)[Lecturer]
+  #course([Fall 2024], [PSYCH 102: _First-Year Opportunity: Contemporary Issues in Psychology_])
 
-#institution([Reed College], [Portland, OR, USA])
+  #block(sticky: true)[Assistant to Instructor]
+  #course([Spring 2024], [PSYCH 3890: _Advanced Psychological Statistics_ (S. Cooper & J. Jackson)])
+  #course([Fall 2022, Fall 2023], [PSYCH 361: _Psychology of Learning_ (L. Green)])
+  #course([Spring 2023], [PSYCH 5068: _Hierarchical Linear Models_ (M. J. Strube)])
 
-#entry([2020–2021], [
-  Teaching Assistant \
-  ECON 201: _Introduction to Economic Analysis_ (D. Hare) \
-  PSYCH 203: _Learning & Comparative Psychology_ (T. Hackenberg) \
-  PSYCH 373: _Learning_ (T. Hackenberg)
-])
+  #institution([Reed College], [Portland, OR, USA])
+
+  #entry([2020–2021], [
+    Teaching Assistant \
+    ECON 201: _Introduction to Economic Analysis_ (D. Hare) \
+    PSYCH 203: _Learning & Comparative Psychology_ (T. Hackenberg) \
+    PSYCH 373: _Learning_ (T. Hackenberg)
+  ])
+]
 
 #section([Research Supervision and Mentoring])
 

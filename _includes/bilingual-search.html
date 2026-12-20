@@ -1,0 +1,28 @@
+<script>
+(() => {
+  // The search widget supplies an English tooltip even on a Chinese page.
+  document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("quarto-search");
+    const button = container?.querySelector("button");
+    if (button && container.title) {
+      button.title = container.title;
+      button.setAttribute("aria-label", container.title);
+    }
+  });
+
+  // Quarto uses one local index for the whole site. Keep its ranking within
+  // each language and offer matches in the other language after those.
+  const search = window.fuseSearch;
+  if (typeof search !== "function") return;
+  const chinese = document.documentElement.lang.startsWith("zh");
+  window.fuseSearch = async (...args) => {
+    const matches = await search(...args);
+    const preferred = [], other = [];
+    for (const match of matches) {
+      const local = match.href.startsWith("zh/") === chinese;
+      (local ? preferred : other).push(match);
+    }
+    return preferred.concat(other);
+  };
+})();
+</script>

@@ -1,0 +1,53 @@
+---
+pagetitle: "行为经济学实验室 | 万浩然"
+description: "认识昆山杜克大学行为经济学实验室的本科生研究助理和实验室主任。"
+image: ../assets/share/zh-lab.jpg
+image-alt: "行为经济学实验室，万浩然，昆山杜克大学"
+open-graph:
+  title: "行为经济学实验室 | 万浩然"
+twitter-card:
+  title: "行为经济学实验室 | 万浩然"
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/lab.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/lab.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/lab.html">
+    <link rel="canonical" href="https://haoranwan.com/zh/lab.html">
+    <meta property="og:url" content="https://haoranwan.com/zh/lab.html">
+page-layout: full
+toc: false
+comments: false
+---
+
+::: {.lab-intro}
+[昆山杜克大学]{.school}
+
+# 行为经济学实验室 {#behavioral-economics-lab .unnumbered}
+
+我们通过行为实验和数学建模，研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。
+
+从简单选择中发现的规律，能在多大程度上解释和预测更复杂的决策？年轻人和老年人在什么情况下会做出不同的选择，原因又是什么？
+:::
+
+## 本科生研究助理 {#undergraduate-research-assistants .lab-section .lab-students}
+
+<!-- 照片和自我介绍均为可选项，请与姓名写在同一行。
+     照片放在姓名前，格式可参照下方实验室主任的 <img> 标签。
+     自我介绍放在毕业年份和专业之后，格式为 [自我介绍]{.lab-bio}。 -->
+
+- **昂雪萌** [2029届 [行为科学（心理学方向）]{.lab-program}]{.lab-details}
+- **胡砚舒** [2030届 [行为科学]{.lab-program}]{.lab-details}
+- **黄珅申** [2030届 [行为科学]{.lab-program}]{.lab-details}
+- **黄昕钰** [2030届 [行为科学]{.lab-program}]{.lab-details}
+- **李怡静** [2029届 [行为科学（心理学方向）]{.lab-program}]{.lab-details}
+- **马艺嘉** [2029届 [行为科学（心理学方向）]{.lab-program}]{.lab-details}
+- **魏凡荟** [2028届 [行为科学（心理学方向）]{.lab-program}]{.lab-details}
+
+## 实验室主任 {#lab-director .lab-section}
+
+<img src="../assets/haoran-wan-small.webp" alt="万浩然的个人照" width="360" height="343" loading="lazy" decoding="async"> **万浩然** [行为科学助理教授]{.lab-details}
+
+## 即时奖赏委员会 {#immediate-rewards-committee .lab-section .lab-committee}
+
+- <img src="../assets/yuumi.webp" alt="悠米正舔着抬起的前爪" width="1254" height="1254" loading="lazy" decoding="async"> **悠米** *委员*
+- <img src="../assets/san-bao.webp" alt="三宝坐在床上，望向镜头" width="1122" height="1402" loading="lazy" decoding="async"> **三宝** *委员*

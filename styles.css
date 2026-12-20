@@ -82,7 +82,9 @@ main a:hover,
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+#quarto-header .navbar-toggler:focus-visible,
+#quarto-header .aa-DetachedSearchButton:focus-visible {
   outline: 2px solid var(--brand-green);
   outline-offset: 4px;
 }
@@ -144,19 +146,76 @@ button:focus-visible {
   padding-bottom: .18em;
 }
 
+/* The alternate language stays separate from the five page links. */
+#quarto-header .language-switch {
+  order: 1000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.45rem;
+  color: var(--brand-blue);
+  font-size: 1rem;
+  line-height: 1.2;
+  text-decoration: none;
+  text-underline-offset: .18em;
+  white-space: nowrap;
+}
+
+#quarto-header .language-switch:hover {
+  color: var(--brand-green);
+  text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+  #quarto-header #quarto-search {
+    margin-inline: .85rem .7rem;
+  }
+
+  #quarto-header .language-switch::before {
+    content: "";
+    height: 1.08em;
+    margin-inline-end: 1rem;
+    border-inline-start: 1px solid var(--brand-rule);
+  }
+}
+
+/* Keep the two characters of the search dialog's cancel button together. */
+.aa-DetachedCancelButton {
+  white-space: nowrap;
+}
+
+html:lang(zh) body,
+html:lang(zh) #quarto-header .navbar-brand,
+.language-switch:lang(zh) {
+  font-family: "EB Garamond", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+}
+
 footer.footer {
   border-top: 1px solid #e6e9ed;
 }
 
 .nav-footer {
-  padding-block: 1rem;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding-block: 1.5rem;
   color: var(--brand-muted);
   font-size: 1rem;
   min-height: 0;
 }
 
-.nav-footer .nav-footer-center:not(:has(*)) {
-  display: none;
+.nav-footer .nav-footer-center {
+  margin: 0;
+  min-height: 0;
+  order: 0;
+}
+
+.nav-footer .dku-logo {
+  display: block;
+  width: 145px;
+  height: auto;
+  margin-inline: auto;
 }
 
 .nav-footer .nav-footer-left,
@@ -168,6 +227,18 @@ footer.footer {
 .nav-footer a {
   color: var(--brand-muted);
   text-underline-offset: .15em;
+}
+
+@media (max-width: 767.98px) {
+  .nav-footer {
+    grid-template-columns: 1fr;
+    gap: 1.3rem;
+    padding-block: 1rem;
+  }
+
+  .nav-footer .dku-logo {
+    width: 128px;
+  }
 }
 
 /* Home and shared page typography */
@@ -278,9 +349,7 @@ section.lab-section {
   margin-bottom: 1.38rem;
 }
 
-.roles a,
 .home-aside a,
-.home-bio a,
 .selected-publications a,
 .publications-intro a,
 .cv-intro a,
@@ -332,6 +401,44 @@ section.lab-section {
     min-height: 2rem;
     font-size: clamp(.94rem, 4.53vw, 1.28rem);
     line-height: 1.09;
+  }
+
+  #quarto-header .language-switch {
+    order: 3;
+    min-width: 2.4rem;
+    min-height: 2rem;
+    font-size: .96rem;
+  }
+
+  #quarto-header #navbarCollapse.show {
+    max-height: calc(100vh - 3.25rem);
+    max-height: calc(100dvh - 3.25rem);
+    overflow-y: auto;
+  }
+
+  #quarto-header .navbar-nav-scroll {
+    max-height: none;
+  }
+
+  #quarto-header #quarto-search {
+    margin-inline: 0;
+  }
+
+  #quarto-header #quarto-search .aa-Autocomplete {
+    width: fit-content;
+  }
+
+  #quarto-header .aa-DetachedSearchButton {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    min-height: 2.65rem;
+    font: inherit;
+    color: var(--brand-ink);
+  }
+
+  #quarto-header .aa-DetachedSearchButton::after {
+    content: attr(title);
   }
 
   #quarto-header .navbar-toggler:focus {
@@ -410,10 +517,6 @@ section.lab-section {
     font-size: 1.13rem;
   }
 
-  .nav-footer {
-    row-gap: .25rem;
-  }
-
   .home-aside a {
     padding-block: .34rem;
   }
@@ -430,7 +533,17 @@ section.lab-section {
   }
 }
 
+@media (max-width: 991.98px) and (max-height: 360px) {
+  #quarto-header .navbar .nav-link {
+    padding-block: .27rem;
+  }
+}
+
 @media (max-width: 354px) {
+  html:lang(en) #quarto-header .navbar-brand {
+    font-size: .9rem;
+  }
+
   .roles {
     letter-spacing: -.012em;
   }
@@ -697,6 +810,7 @@ h3.pub-year {
 
 .lab-students ul {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   row-gap: 1.15rem;
   margin-top: 1.1rem;
 }
@@ -740,6 +854,22 @@ h3.pub-year {
 /* Keep each program together on narrow phones and beside optional portraits. */
 .lab-students .lab-details {
   container-type: inline-size;
+}
+
+.lab-students .lab-bio {
+  grid-column: 2;
+  max-width: 46rem;
+  margin-top: .4em;
+  line-height: 1.48;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+/* On phones, let the introduction use the full width below the portrait. */
+@media (max-width: 575.98px) {
+  .lab-students .lab-bio {
+    grid-column: 1 / -1;
+  }
 }
 
 .lab-program::before {
@@ -793,13 +923,6 @@ h3.pub-year {
 
 .lab-committee li em {
   display: block;
-}
-
-@media (min-width: 992px) {
-  .lab-students ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: clamp(1.5rem, 4vw, 4rem);
-  }
 }
 
 /* Curriculum Vitae */

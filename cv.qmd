@@ -9,6 +9,9 @@ twitter-card:
   title: "Curriculum Vitae | Haoran (Matt) Wan"
 include-in-header:
   text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/cv.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/cv.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/cv.html">
     <link rel="canonical" href="https://haoranwan.com/cv.html">
     <meta property="og:url" content="https://haoranwan.com/cv.html">
 page-layout: full
@@ -16,33 +19,12 @@ toc: false
 comments: false
 ---
 
-::: {.cv-intro}
+::: {.cv-intro data-preview-title="Curriculum Vitae of Haoran (Matt) Wan"}
 # Curriculum Vitae {#curriculum-vitae .unnumbered}
 
 *Winter 2026*
 
 [[View CV](Haoran-Wan-CV.pdf){target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)"} [·]{aria-hidden="true"} [Download PDF](Haoran-Wan-CV.pdf){download="Haoran-Wan-CV.pdf"}]{.cv-links}
 
-```{=html}
-<script>
-(() => {
-  // Keep both links available even when the browser cannot display PDFs inline.
-  if (navigator.pdfViewerEnabled === false) return;
-  const page = document.querySelector(".cv-intro");
-  const desktop = window.matchMedia("(min-width: 992px)");
-  const preview = document.createElement("iframe");
-  preview.title = "Curriculum Vitae of Haoran (Matt) Wan";
-  preview.src = page.querySelector("a[download]").href;
-
-  function updatePreview() {
-    if (desktop.matches && !preview.isConnected) page.append(preview);
-    if (!desktop.matches) preview.remove();
-  }
-
-  // Let the page settle before the browser sizes its PDF viewer.
-  document.fonts.ready.then(() => requestAnimationFrame(updatePreview));
-  desktop.addEventListener("change", updatePreview);
-})();
-</script>
-```
+{{< include _includes/cv-preview.md >}}
 :::

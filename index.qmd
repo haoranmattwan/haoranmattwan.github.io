@@ -9,6 +9,9 @@ twitter-card:
   title: "Haoran (Matt) Wan"
 include-in-header:
   text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/">
     <link rel="canonical" href="https://haoranwan.com/">
     <meta property="og:url" content="https://haoranwan.com/">
 page-layout: full
@@ -38,15 +41,15 @@ aliases:
 # Haoran (Matt) Wan {#haoran-wan .unnumbered}
 
 [Assistant Professor of Behavioral Science\
-Director, [Behavioral Economics Laboratory](lab.qmd)]{.roles}
+Director, Behavioral Economics Laboratory]{.roles}
 :::
 
 ::: {.home-bio}
-My [research](research.qmd) examines how delay and uncertainty affect the subjective value of gains and losses. I am particularly interested in how accurately simple choices predict more complex decisions and whether the same principles govern choice across adulthood.
+I study how delay and uncertainty affect the value people place on gains and losses. I am interested in how well the principles governing simple choices explain and predict more complex financial and health-related decisions. I also study when and why younger and older adults make different choices.
 
 I received my Ph.D. in Psychological & Brain Sciences from Washington University in St. Louis and my B.A. in Economics and Psychology from Reed College.
 
-I teach *Introduction to Behavioral Science* and *Institutions, Groups, and Society*.
+At Duke Kunshan, I teach *Introduction to Behavioral Science* and *Institutions, Groups, and Society*. I also mentor undergraduate researchers in my lab.
 :::
 
 ::::

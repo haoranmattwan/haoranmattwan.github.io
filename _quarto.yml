@@ -3,8 +3,10 @@ project:
   # Home owns both old URLs through its aliases. Keep their source out of search and the sitemap.
   render:
     - "*.qmd"
+    - "zh/*.qmd"
     - "!about.qmd"
     - "!contact.qmd"
+  post-render: _includes/bilingual-nav.ts
   resources:
     - "profile.jpg"
     - "assets/*"
@@ -41,6 +43,7 @@ website:
 
   page-footer:
     left: "© 2026 Haoran Wan"
+    center: '<img class="dku-logo" src="assets/dku-logo.png" alt="Duke Kunshan University" width="480" height="154" decoding="async">'
     right: "[haoran.wan@dukekunshan.edu.cn](mailto:haoran.wan@dukekunshan.edu.cn)"
 
 # --- Site-wide Formatting ---
@@ -51,6 +54,7 @@ format:
     sansfont: "EB Garamond"
     monofont: "EB Garamond"
     css: styles.css
+    include-after-body: _includes/bilingual-search.html
     pagetitle: "{{< meta title >}} | Haoran Wan"
 
 execute:

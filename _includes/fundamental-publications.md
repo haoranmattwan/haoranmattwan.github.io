@@ -1,0 +1,1 @@
+- [Delay–probability asymmetry in discounting: An anomaly in multiattribute choice](https://doi.org/10.1002/jeab.70123) [(Myerson et al., 2026)]{.authors}

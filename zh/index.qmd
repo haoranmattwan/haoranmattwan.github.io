@@ -1,0 +1,52 @@
+---
+pagetitle: "首页 | 万浩然"
+description: "万浩然，昆山杜克大学行为科学助理教授、行为经济学实验室主任。研究人们如何权衡眼前与未来的得失，以及不确定性与年龄如何影响决策。"
+image: ../assets/share/zh-index.jpg
+image-alt: "万浩然，昆山杜克大学行为科学助理教授"
+open-graph:
+  title: "万浩然"
+twitter-card:
+  title: "万浩然"
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/">
+    <link rel="canonical" href="https://haoranwan.com/zh/">
+    <meta property="og:url" content="https://haoranwan.com/zh/">
+page-layout: full
+toc: false
+comments: false
+---
+
+:::: {#about-me .home-profile}
+
+::: {#contact .home-aside}
+<img src="../assets/haoran-wan.webp" srcset="../assets/haoran-wan-small.webp 360w, ../assets/haoran-wan.webp 832w" sizes="(max-width: 800px) clamp(136px, 36vw, 187px), (max-width: 960px) 272px, (max-width: 1127px) 29vw, 322px" alt="万浩然的个人照" width="832" height="792" fetchpriority="high">
+
+[haoran.wan@dukekunshan.edu.cn](mailto:haoran.wan@dukekunshan.edu.cn)
+
+- [Google Scholar](https://scholar.google.com/citations?user=wOmVqukAAAAJ&hl=en){lang=en}
+- [ORCID](https://orcid.org/0000-0002-3434-3146){lang=en}
+- [GitHub](https://github.com/haoranmattwan){lang=en}
+- [CV](cv.qmd){aria-label="个人简历（CV）"}
+:::
+
+::: {.home-heading}
+[昆山杜克大学]{.school}
+
+# 万浩然 {#haoran-wan .unnumbered}
+
+[行为科学助理教授\
+行为经济学实验室主任]{.roles}
+:::
+
+::: {.home-bio}
+我研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。我希望了解，从简单选择中发现的规律，能在多大程度上解释和预测日常生活中更为复杂的财务和健康决策。我也关注年轻人和老年人在什么情况下会做出不同的选择，以及这些差异从何而来。
+
+我在圣路易斯华盛顿大学（[Washington University in St. Louis]{lang=en}）获得心理与脑科学博士学位。此前，我在里德学院（[Reed College]{lang=en}）主修经济学与心理学，获得文学学士学位。
+
+我在昆山杜克大学讲授 [*Introduction to Behavioral Science*]{lang=en} 和 [*Institutions, Groups, and Society*]{lang=en} 两门本科课程，并指导本科生开展科研工作。
+:::
+
+::::

@@ -1,6 +1,6 @@
 ---
 pagetitle: "Research"
-description: "Haoran Wan studies discounting, how well simple choices predict more complex decisions, and when and why younger and older adults make different choices."
+description: "Haoran Wan studies how delay and uncertainty influence decision-making and when and why younger and older adults make different choices."
 image: assets/share/research.jpg
 image-alt: "Research, Haoran (Matt) Wan, Duke Kunshan University"
 open-graph:
@@ -9,6 +9,9 @@ twitter-card:
   title: "Research | Haoran (Matt) Wan"
 include-in-header:
   text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/research.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/research.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/research.html">
     <link rel="canonical" href="https://haoranwan.com/research.html">
     <meta property="og:url" content="https://haoranwan.com/research.html">
 page-layout: full
@@ -19,43 +22,87 @@ comments: false
 ::: {.research-intro}
 # Research {#research .unnumbered}
 
-Many of the decisions people make involve choosing between outcomes that differ in when they will occur and how likely they are to occur. The decrease in the subjective value of an outcome with increasing delay or decreasing probability is referred to as *discounting*.
+I study how people make decisions involving gains and losses that are delayed, uncertain, or both. Much of my research concerns *discounting*, the decrease in the subjective value of an outcome with increasing delay or decreasing probability.
 
-My research concerns what the discounting of gains and losses can tell us about how individuals make decisions. Drawing on my training in judgment & decision-making, behavioral economics, and quantitative methods, I use experimental methods and quantitative models to examine the principles governing choice and the generality of these principles across individuals and across the adult lifespan.
+I use behavioral experiments and mathematical models to investigate the principles governing choice and the sources of age differences in decision-making.
 :::
 
-## Fundamental Principles of Decision-Making {#fundamental-principles .research-theme}
+:::: {.research-theme}
+## From Simple Choices to Complex Decisions {#fundamental-principles}
 
-*To what extent do the principles governing relatively simple choices generalize to more complex decisions?*
+*When and to what extent can the principles governing relatively simple choices explain and predict more complex decisions?*
 
 ::: {#multiattribute .research-copy}
-[Much of what we know about decision-making]{#foundations} comes from studying relatively simple choices in which the effects of different attributes of an outcome can be examined separately. Many of the decisions people face in everyday life, however, involve multiple outcomes, each of which may be both delayed and probabilistic.
+Much of what we know about human decision-making comes from experiments that deliberately simplify the choices people face. By varying one attribute at a time, we can examine how choice depends on the amount, timing, and likelihood of an outcome and on whether it is a gain or a loss.
 
-[An important consideration]{#measurement} in developing a quantitative account of choice is how the subjective values of these outcomes are measured. My research has examined the extent to which different procedures and measures of discounting assess the same underlying construct.
+An important question is how well the principles established under these conditions hold when people consider several of these attributes simultaneously. My colleagues and I have found, for example, that people’s willingness to wait for a certain reward can depend on whether other choices they face involve uncertain rewards.
 
-My lab seeks to determine how accurately more complex decisions can be predicted from the valuation of individual outcomes, the conditions under which such predictions hold, and the reasons for departures from these predictions.
+Many important financial and health-related decisions involve a series of gains and losses that differ in both timing and likelihood. How much do we need to know about each outcome to predict the choices people make when these outcomes are combined?
+
+My lab investigates when the principles governing simple choices are sufficient to explain more complex decisions, why they sometimes fail, and how the limits of their generality vary across individuals and circumstances.
 :::
 
-### Selected publications {#fundamental-principles-publications .selected-publications}
+### Selected publication {#fundamental-principles-publications .selected-publications}
 
-- [Individual differences in degree of discounting: Do different procedures and measures assess the same construct?](https://doi.org/10.1016/j.beproc.2023.104864) [(Wan, Myerson, & Green, 2023)]{.authors}
-- [Brief assessments of delay discounting](https://doi.org/10.1007/s40732-025-00665-w) [(Wan, Green, & Myerson, 2025)]{.authors}
-- [Delay–probability asymmetry in discounting](https://doi.org/10.1002/jeab.70123) [(Myerson et al., 2026)]{.authors}
+{{< include _includes/fundamental-publications.md >}}
+::::
 
-## Age Differences in Decision-Making {#age-differences .research-theme}
+:::: {.research-theme}
+## Age Differences in Decision-Making {#age-differences}
 
 *When and why do younger and older adults make different decisions?*
 
 ::: {#lifespan .research-copy}
-Research on age differences in decision-making has yielded seemingly inconsistent findings. Our research on delay and probability discounting suggests that the nature and extent of age differences depend both on the attributes of the outcomes under consideration and on the financial circumstances of the individuals making the decisions.
+Adults of different ages may differ in their willingness to wait for a reward, accept financial risks, or postpone a payment. The reasons for these differences are often unclear. A preference for receiving money sooner, for example, may reflect how much a person values a future payment, the financial consequences of waiting, or uncertainty about receiving the money.
 
-An important theoretical question is whether age differences in choice reflect differences in the principles governing decision-making. Younger and older adults may make different decisions even when the same principles govern their choices.
+In our studies, older adults generally discounted delayed gains and losses less steeply than younger adults did. For probabilistic outcomes, older adults tended to discount probabilistic gains more steeply, but we found no age difference in the discounting of probabilistic losses.
 
-My lab examines the extent to which age differences in decision-making reflect differences in the valuation of individual outcomes and in how these outcomes are combined. Of particular interest is whether the relative influence of different attributes on choice varies with the decision context in the same way for younger and older adults. We also examine the contributions of individual characteristics, financial circumstances, and differences in how individuals respond to these circumstances.
+My lab investigates how individual characteristics, financial circumstances, and the nature of the decision contribute to age differences in choice.
+
+Younger and older adults may differ in how they value the same gain or loss. How well do these differences predict age differences in decisions involving multiple outcomes? When do we also need to consider how younger and older adults combine these outcomes?
 :::
 
 ### Selected publications {#age-differences-publications .selected-publications}
 
-- [Age-related differences in delay discounting: Income matters](https://doi.org/10.1037/pag0000818) [(Wan et al., 2024)]{.authors}
-- [Age, income, and the discounting of delayed monetary losses](https://doi.org/10.1093/geronb/gbaf162) [(Wan et al., 2025)]{.authors}
-- [Age, income, and the discounting of delayed and probabilistic rewards](https://doi.org/10.3389/fpsyg.2026.1765142) [(Wan et al., 2026)]{.authors}
+{{< include _includes/age-publications.md >}}
+::::
+
+:::: {.research-theme}
+## Measurement of Discounting {#measurement}
+
+*Do different procedures and measures of discounting capture the same individual differences in choice?*
+
+::: {.research-copy}
+Our understanding of individual and group differences in decision-making depends in part on how these differences are measured.
+
+My colleagues and I have compared the adjusting-amount procedure with two questionnaires used to assess the discounting of delayed gains and losses. Our findings suggest that, for both gains and losses, different procedures and measures assess the same underlying construct.
+
+We have also developed shorter versions of both questionnaires that retain the psychometric properties of the original instruments while reducing administration time by a third.
+:::
+
+### Selected publications {#measurement-publications .selected-publications}
+
+{{< include _includes/measurement-publications.md >}}
+::::
+
+:::: {.research-theme}
+## Choice and Reinforcement in Nonhuman Animals {#foundations}
+
+*How general are the principles governing choice across species and different kinds of rewards?*
+
+::: {.research-copy}
+Research with nonhuman animals allows us to study choice under conditions that can be controlled more precisely than is typically possible in research with humans.
+
+In collaborative studies with rats, we have examined how the availability and cost of food and opportunities for social interaction influence the demand for each. We found, for example, that rats sought more opportunities for social interaction as the effort required to obtain food increased.
+
+Our research with pigeons has examined how uncertainty affects the value of food and what determines how many tokens pigeons accumulate before exchanging them for food.
+:::
+
+### Selected publications {#foundations-publications .selected-publications}
+
+{{< include _includes/animal-publications.md >}}
+::::
+
+::: {.research-intro .mt-4}
+See [Publications](https://haoranwan.com/publications.html) for a complete list of publications, analysis code, and available data.
+:::

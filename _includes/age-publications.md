@@ -1,0 +1,3 @@
+- [Age-related differences in delay discounting: Income matters](https://doi.org/10.1037/pag0000818) [(Wan et al., 2024)]{.authors}
+- [Age, income, and the discounting of delayed monetary losses](https://doi.org/10.1093/geronb/gbaf162) [(Wan et al., 2025)]{.authors}
+- [Age, income, and the discounting of delayed and probabilistic rewards](https://doi.org/10.3389/fpsyg.2026.1765142) [(Wan et al., 2026)]{.authors}

@@ -1,0 +1,3 @@
+- [Individual differences in degree of discounting: Do different procedures and measures assess the same construct?](https://doi.org/10.1016/j.beproc.2023.104864) [(Wan, Myerson, & Green, 2023)]{.authors}
+- [Delayed monetary losses: Do different procedures and discounting measures assess the same construct?](https://doi.org/10.1016/j.beproc.2024.105101) [(Wan, Green, & Myerson, 2024)]{.authors}
+- [Brief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires](https://doi.org/10.1007/s40732-025-00665-w) [(Wan, Green, & Myerson, 2025)]{.authors}

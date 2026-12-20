@@ -1,0 +1,6 @@
+lang: zh-Hans
+title-prefix: ""
+language:
+  search-matching-documents-text: "个相关页面"
+  search-no-results-text: "未找到相关结果"
+  search-submit-button-title: "搜索"

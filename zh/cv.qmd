@@ -1,0 +1,30 @@
+---
+pagetitle: "个人简历 | 万浩然"
+description: "查看或下载昆山杜克大学行为科学助理教授万浩然的英文简历（PDF）。"
+image: ../assets/share/zh-cv.jpg
+image-alt: "个人简历，万浩然，昆山杜克大学"
+open-graph:
+  title: "个人简历 | 万浩然"
+twitter-card:
+  title: "个人简历 | 万浩然"
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="en" href="https://haoranwan.com/cv.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/cv.html">
+    <link rel="alternate" hreflang="x-default" href="https://haoranwan.com/cv.html">
+    <link rel="canonical" href="https://haoranwan.com/zh/cv.html">
+    <meta property="og:url" content="https://haoranwan.com/zh/cv.html">
+page-layout: full
+toc: false
+comments: false
+---
+
+::: {.cv-intro data-preview-title="万浩然的英文简历（PDF）"}
+# 个人简历 {#curriculum-vitae .unnumbered}
+
+*2026年冬季 · 英文版*
+
+[[在线查看](../Haoran-Wan-CV.pdf){target="_blank" rel="noopener" hreflang="en" aria-label="在线查看英文简历（PDF，在新标签页中打开）"} [·]{aria-hidden="true"} [下载 PDF](../Haoran-Wan-CV.pdf){download="Haoran-Wan-CV.pdf" hreflang="en" aria-label="下载 PDF 格式的英文简历"}]{.cv-links}
+
+{{< include ../_includes/cv-preview.md >}}
+:::

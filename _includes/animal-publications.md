@@ -1,0 +1,3 @@
+- [A behavioral-economic analysis of demand and preference for social and food reinforcement in rats](https://doi.org/10.1016/j.lmot.2021.101780) [(Kirkman, Wan, & Hackenberg, 2022)]{.authors}
+- [Discounting of probabilistic food reinforcement by pigeons](https://doi.org/10.1002/jeab.70042) [(Oliveira et al., 2025)]{.authors}
+- [Behavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy](https://doi.org/10.1002/jeab.70095) [(Wan, Tan, & Hackenberg, 2026)]{.authors}
