@@ -72,6 +72,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link rel="alternate" hreflang="en" href="https://haoranwan.com/">
+<link rel="alternate" hreflang="zh-Hans" href="https://haoranwan.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://haoranwan.com/">
 <link rel="canonical" href="https://haoranwan.com/">
 <meta property="og:url" content="https://haoranwan.com/">
 
@@ -100,8 +103,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Behavioral Economics Laboratory</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -127,7 +129,9 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">CV</span></a>
   </li>  
 </ul>
+<div id="quarto-search" class="" title="Search"></div>
           </div> <!-- /navcollapse -->
+<a class="language-switch" href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
             <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
@@ -160,19 +164,47 @@ ul.task-list li input[type="checkbox"] {
 <section id="haoran-wan" class="level1 unnumbered">
 <h1 class="unnumbered">Haoran (Matt) Wan</h1>
 <p><span class="roles">Assistant Professor of Behavioral Science<br>
-Director, <a href="./lab.html">Behavioral Economics Laboratory</a></span></p>
+Director, Behavioral Economics Laboratory</span></p>
 </section>
 </div>
 <div class="home-bio">
-<p>My <a href="./research.html">research</a> examines how delay and uncertainty affect the subjective value of gains and losses. I am particularly interested in how accurately simple choices predict more complex decisions and whether the same principles govern choice across adulthood.</p>
+<p>I study how delay and uncertainty affect the value people place on gains and losses. I am interested in how well the principles governing simple choices explain and predict more complex financial and health-related decisions. I also study when and why younger and older adults make different choices.</p>
 <p>I received my Ph.D.&nbsp;in Psychological &amp; Brain Sciences from Washington University in St.&nbsp;Louis and my B.A. in Economics and Psychology from Reed College.</p>
-<p>I teach <em>Introduction to Behavioral Science</em> and <em>Institutions, Groups, and Society</em>.</p>
+<p>At Duke Kunshan, I teach <em>Introduction to Behavioral Science</em> and <em>Institutions, Groups, and Society</em>. I also mentor undergraduate researchers in my lab.</p>
 </div>
 </div>
 
 
 
 </main> <!-- /main -->
+<script>
+(() => {
+  // The search widget supplies an English tooltip even on a Chinese page.
+  document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("quarto-search");
+    const button = container?.querySelector("button");
+    if (button && container.title) {
+      button.title = container.title;
+      button.setAttribute("aria-label", container.title);
+    }
+  });
+
+  // Quarto uses one local index for the whole site. Keep its ranking within
+  // each language and offer matches in the other language after those.
+  const search = window.fuseSearch;
+  if (typeof search !== "function") return;
+  const chinese = document.documentElement.lang.startsWith("zh");
+  window.fuseSearch = async (...args) => {
+    const matches = await search(...args);
+    const preferred = [], other = [];
+    for (const match of matches) {
+      const local = match.href.startsWith("zh/") === chinese;
+      (local ? preferred : other).push(match);
+    }
+    return preferred.concat(other);
+  };
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -580,8 +612,8 @@ Director, <a href="./lab.html">Behavioral Economics Laboratory</a></span></p>
 <p>© 2026 Haoran Wan</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<p><img class="dku-logo" src="assets/dku-logo.png" alt="Duke Kunshan University" width="480" height="154" decoding="async"></p>
+</div>
     <div class="nav-footer-right">
 <p><a href="mailto:haoran.wan@dukekunshan.edu.cn">haoran.wan@dukekunshan.edu.cn</a></p>
 </div>
