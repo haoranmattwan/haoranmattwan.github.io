@@ -4,49 +4,56 @@
     "href": "zh/research.html",
     "title": "研究方向",
     "section": "",
-    "text": "我研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。我尤其关注心理学中的折扣（discounting）现象。一般而言，一项收益或损失发生的时间越晚，或发生的可能性越小，它对人们当下决策的影响就越小。"
+    "text": "要预测一个人会做出怎样的选择，我们需要对每个选项可能带来的得失了解多少？又需要对这个人及其所处的环境了解多少？\n我的研究围绕这两个问题展开。我尤其关注心理学中的折扣（discounting）现象。以金钱为例，同样一笔收入，拿到这笔钱的时间越晚，或拿到的可能性越小，人们往往觉得它在当下的价值越低。同样一笔支出，如果可以推迟支付，或未必需要支付，人们眼下感受到的负担通常也会轻一些。\n我和同事们研究了如何测量折扣程度的个体差异，考察了延迟和不确定性如何共同影响人们的选择，以及决策中的年龄差异与收入水平和所涉收益或损失的性质有何关系。\n在此基础上，我们实验室进一步探讨选择行为的基本规律在什么情况下能够解释和预测更为复杂的决策，以及年轻人和老年人在决策上的差异从何而来。从长远来看，我希望这些研究能为改善不同年龄段成年人的健康状况、增进其经济福祉提供科学依据。"
   },
   {
     "objectID": "zh/research.html#fundamental-principles",
     "href": "zh/research.html#fundamental-principles",
     "title": "研究方向",
     "section": "从简单选择到复杂决策",
-    "text": "从简单选择到复杂决策\n从相对简单的选择中发现的规律，能在多大程度上解释和预测更复杂的决策？\n\n为了理解人们如何做出决策，我们往往从简化现实生活中的选择情境入手。在实验中，我们可以一次只改变一个条件，分别考察收益或损失的大小、发生的时间和发生的可能性如何影响人们的选择。我们也可以在其他条件相同的情况下，比较人们面对收益和损失时的选择有何不同。\n当人们需要同时考虑多个因素时，原有的规律在多大程度上仍然适用？我和同事们发现，即使一笔钱确定能拿到，人们是否愿意等待，有时也取决于他们在其他选择中面临的不确定性。\n在许多关乎财务和健康的重要决策中，一个决定往往会带来一系列收益和损失，而这些得失发生的时间和可能性又各不相同。要预测人们最终会如何选择，我们需要对其中的每一项得失了解多少？\n我们实验室关注的是从简单选择中发现的规律在什么情况下足以解释复杂决策，以及为什么这些规律有时会失效。我们还进一步探究这些规律的适用范围如何因人、因情境而异。\n\n\n代表性论文\n\n\nDelay–probability asymmetry in discounting: An anomaly in multiattribute choice (Myerson et al., 2026)"
+    "text": "从简单选择到复杂决策\n从相对简单的选择中发现的规律，在什么情况下、又能在多大程度上解释和预测更复杂的决策？\n\n为了理解人们如何做出决策，我们往往从简化现实生活中的选择情境入手。在实验中，我们可以一次只改变一个条件，分别考察收益或损失的大小、发生的时间和发生的可能性如何影响人们的选择。我们也可以在其他条件相同的情况下，比较人们面对收益和损失时的选择有何不同。\n当人们需要同时考虑多个因素时，原有的规律在多大程度上仍然适用？我和同事们发现，即使一笔钱确定能拿到，人们是否愿意等待，有时也取决于他们面临的其他选择。例如，当其他选择中的收益既需要等待，又不一定能兑现时，人们反而更愿意等待那笔确定能拿到的钱。\n现实生活中，许多关乎财务和健康的重要决策都涉及多项得失。以选择医疗保险为例，两份保险中，一份每月的保费较高，但一旦患上重病，个人需要承担的医疗费用就会少得多。如果我们知道一个人如何分别看待每月多付的保费和将来可能省下的医疗费，能否据此预测他会选择哪份保险？\n我们实验室研究的是，在什么情况下，了解人们如何看待每一项收益和损失，就足以预测他们在同时面对多项得失时会做出怎样的选择。我们还探究为什么这样的预测有时会失准，以及预测的准确程度如何因人、因情境而异。\n\n\n代表性论文\n\n\nDelay–probability asymmetry in discounting: An anomaly in multiattribute choice (Myerson et al., 2026)"
   },
   {
     "objectID": "zh/research.html#age-differences",
     "href": "zh/research.html#age-differences",
     "title": "研究方向",
     "section": "决策中的年龄差异",
-    "text": "决策中的年龄差异\n年轻人和老年人在什么情况下会做出不同的选择？这些差异又是如何产生的？\n\n人们愿意为一份回报等待多久、愿意承担多大的财务风险、是否倾向于推迟付款，都可能因年龄而异。然而，这些差异背后的原因未必显而易见。例如，同样是希望早些拿到一笔钱，有人是因为更看重眼前的收益，有人是为了避免等待带来的额外经济负担，还有人则是因为不确定自己将来能否拿到这笔钱。\n我们的研究发现，与年轻人相比，老年人对延迟收益和延迟损失的折扣程度通常较低，对不确定收益的折扣程度则往往较高。对于不确定损失，我们没有发现折扣程度上存在显著的年龄差异。\n我们实验室进一步探讨个人特征、经济状况以及决策本身的特点如何影响这些年龄差异。\n面对同一项收益或损失，年轻人和老年人可能会有不同的评价。当一项决策涉及多项得失时，仅凭这些评价上的差异，我们能在多大程度上预测他们在选择上的差异？在什么情况下，我们还需要了解他们综合考虑各项得失的方式有何不同？\n\n\n代表性论文\n\n\nAge-related differences in delay discounting: Income matters (Wan et al., 2024)\nAge, income, and the discounting of delayed monetary losses (Wan et al., 2025)\nAge, income, and the discounting of delayed and probabilistic rewards (Wan et al., 2026)"
+    "text": "决策中的年龄差异\n年轻人和老年人在什么情况下会做出不同的选择？这些差异又是如何产生的？\n\n人们愿意为一份回报等待多久、愿意承担多大的财务风险、是否倾向于推迟付款，都可能因年龄而异。然而，这些差异背后的原因未必显而易见。例如，同样是希望早些拿到一笔钱，有人是因为更看重眼前的收益，有人是为了避免等待带来的额外经济负担，还有人则是因为不确定自己将来能否拿到这笔钱。\n我们的研究表明，决策中年龄差异的大小和方向，在一定程度上取决于个人的经济状况和决策的性质。与年轻人相比，老年人通常更愿意多等一段时间，以便拿到更多的钱。这一差异在收入较低的人群中尤为明显。如果推迟付款意味着要多付钱，老年人也更倾向于立即付款，尤其是在金额较大时。在确定收益和不确定收益之间做选择时，老年人往往比年轻人更倾向于规避风险。不过，在成年晚期以及收入较高的人群中，这一年龄差异相对较小。我们尚未发表的分析结果显示，面对潜在损失时，年轻人和老年人的风险偏好没有显著差异。\n我们实验室进一步探讨个人的经济状况、认知能力、人格特质和心理困扰在多大程度上能够解释这些年龄差异。我们也关注选择行为的基本规律能否同样适用于不同年龄段的成年人。当一项决策涉及多项得失时，仅凭年轻人和老年人对每一项收益和损失的评价，我们能在多大程度上预测两个群体在选择上的差异？在什么情况下，我们还需要了解他们各自如何综合考虑这些得失？\n\n\n代表性论文\n\n\nAge-related differences in delay discounting: Income matters (Wan et al., 2024)\nAge, income, and the discounting of delayed monetary losses (Wan et al., 2025)\nAge, income, and the discounting of delayed and probabilistic rewards (Wan et al., 2026)"
   },
   {
     "objectID": "zh/research.html#measurement",
     "href": "zh/research.html#measurement",
     "title": "研究方向",
     "section": "折扣的测量",
-    "text": "折扣的测量\n采用不同的方法测量折扣，所反映的个体差异是否一致？\n\n要理解决策中的个体差异和群体差异，首先需要了解研究结论在多大程度上取决于所采用的测量方法。\n我和同事们将实验中常用的金额调整法与两份问卷进行了比较。这两份问卷分别用于测量人们对延迟收益和延迟损失的折扣程度。研究结果表明，无论考察的是收益还是损失，不同测量方法和指标所反映的个体差异都具有较高的一致性。\n在此基础上，我们还开发了这两份问卷的简版。简版问卷的信度和效度与原版相当，作答时间则缩短了约三分之一。\n\n\n代表性论文\n\n\nIndividual differences in degree of discounting: Do different procedures and measures assess the same construct? (Wan, Myerson, & Green, 2023)\nDelayed monetary losses: Do different procedures and discounting measures assess the same construct? (Wan, Green, & Myerson, 2024)\nBrief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires (Wan, Green, & Myerson, 2025)"
+    "text": "折扣的测量\n采用不同的方法测量折扣，所反映的个体差异是否一致？\n\n要理解决策中的个体差异和群体差异，首先需要了解研究结论在多大程度上取决于所采用的测量方法。\n我和同事们将实验中常用的金额调整法与两份问卷进行了比较。这两份问卷分别用于测量人们对延迟收益和延迟损失的折扣程度。我们发现，无论考察的是收益还是损失，在一种测量方法下表现出较高折扣程度的人，在另一种方法下通常也表现出较高的折扣程度。这些结果表明，不同测量方法和指标所反映的个体差异具有较高的一致性。\n在此基础上，我们还开发了这两份问卷的简版。简版问卷的信度和效度与原版相当，作答时间则缩短了约三分之一。\n\n\n代表性论文\n\n\nIndividual differences in degree of discounting: Do different procedures and measures assess the same construct? (Wan, Myerson, & Green, 2023)\nDelayed monetary losses: Do different procedures and discounting measures assess the same construct? (Wan, Green, & Myerson, 2024)\nBrief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires (Wan, Green, & Myerson, 2025)"
   },
   {
     "objectID": "zh/research.html#foundations",
     "href": "zh/research.html#foundations",
     "title": "研究方向",
     "section": "动物的选择行为与强化作用",
-    "text": "动物的选择行为与强化作用\n选择行为的基本规律在多大程度上适用于不同的物种和不同类型的奖励？\n\n与人类决策研究相比，动物实验往往能更精确地控制影响选择的各种因素，为检验选择行为的基本规律及其适用范围提供了有利条件。\n在与同事合作开展的实验中，我们让大鼠在获取食物和接触同伴之间做出选择。通过分别改变获得这两种奖励所需付出的努力，我们考察了大鼠对食物和社交接触的需求如何随之变化。我们发现，当获取食物变得更加费力时，大鼠会更频繁地寻求与同伴接触的机会。\n我们还通过鸽子实验，考察了获得食物的可能性如何影响食物对鸽子的价值。在另一项研究中，我们让鸽子用代币兑换食物，探究哪些因素会影响它们在兑换前积攒的代币数量。\n\n\n代表性论文\n\n\nA behavioral-economic analysis of demand and preference for social and food reinforcement in rats (Kirkman, Wan, & Hackenberg, 2022)\nDiscounting of probabilistic food reinforcement by pigeons (Oliveira et al., 2025)\nBehavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy (Wan, Tan, & Hackenberg, 2026)"
+    "text": "动物的选择行为与强化作用\n选择行为的基本规律在多大程度上适用于不同的物种和不同类型的奖励？\n\n人类和其他动物都面临一个基本问题。时间和资源有限，应该如何在不同的活动之间分配时间和精力？这在一定程度上取决于有哪些选择、每种选择能带来什么，以及为了做出这一选择需要放弃什么。\n在动物实验中，我们可以系统地改变这些条件，检验现有的选择理论能否准确预测个体的行为。我和同事们以大鼠和鸽子为研究对象，考察了不同奖励之间在多大程度上可以相互替代，不确定性如何影响奖励的价值，以及在什么情况下，个体会立即使用已有的资源，或将其积攒起来，留待日后使用。\n我们的研究发现，即使物种和奖励的类型大不相同，选择行为也可能遵循相似的规律。例如，随着获得奖励的可能性降低，金钱对人的价值和食物对鸽子的价值都会随之下降。这两种变化可以用同一种数学函数来描述。\n\n\n代表性论文\n\n\nA behavioral-economic analysis of demand and preference for social and food reinforcement in rats (Kirkman, Wan, & Hackenberg, 2022)\nDiscounting of probabilistic food reinforcement by pigeons (Oliveira et al., 2025)\nBehavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy (Wan, Tan, & Hackenberg, 2026)"
   },
   {
     "objectID": "zh/lab.html",
     "href": "zh/lab.html",
     "title": "行为经济学实验室",
     "section": "",
-    "text": "昆山杜克大学\n\n\n我们通过行为实验和数学建模，研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。\n从简单选择中发现的规律，能在多大程度上解释和预测更复杂的决策？年轻人和老年人在什么情况下会做出不同的选择，原因又是什么？"
+    "text": "昆山杜克大学\n\n\n我们研究收益和损失发生的时间及可能性如何影响人们的选择。在实验室里，本科生研究助理与万浩然老师共同设计和开展行为实验，检验数学模型能否准确预测人们的选择。我们实验室长期目标是改善不同年龄段成年人的健康状况、增进其经济福祉提供科学依据。"
+  },
+  {
+    "objectID": "zh/lab.html#current-research-projects",
+    "href": "zh/lab.html#current-research-projects",
+    "title": "行为经济学实验室",
+    "section": "当前研究项目",
+    "text": "当前研究项目\n\n\n从简单选择到复杂决策\n日常生活中，许多关乎财务和健康的重要决策都涉及多项得失。我们通过人们在相对简单的情境中做出的选择，了解他们如何看待每一项收益和损失。当人们需要综合考虑这些得失时，仅凭这些信息，我们能在多大程度上预测他们的选择？我们还探究为什么这样的预测有时会失准，以及预测的准确程度如何因人、因情境而异。\n\n\n决策中的年龄差异\n选择行为的基本规律能否同样适用于不同年龄段的成年人？如果年轻人和老年人对每一项收益和损失的评价都很接近，那么在综合考虑这些得失时，他们也会做出相似的选择吗？我们探讨个人的经济状况、认知能力、人格特质和心理困扰在多大程度上能够解释决策中的年龄差异。\n\n\n有关实验室研究工作的更多介绍，请参见研究方向。"
   },
   {
     "objectID": "zh/lab.html#undergraduate-research-assistants",
     "href": "zh/lab.html#undergraduate-research-assistants",
     "title": "行为经济学实验室",
     "section": "本科生研究助理",
-    "text": "本科生研究助理\n\n\n昂雪萌 2029届 行为科学（心理学方向）\n胡砚舒 2030届 行为科学\n黄珅申 2030届 行为科学\n黄昕钰 2030届 行为科学\n李怡静 2029届 行为科学（心理学方向）\n马艺嘉 2029届 行为科学（心理学方向）\n魏凡荟 2028届 行为科学（心理学方向）"
+    "text": "本科生研究助理\n本科生研究助理参与科研工作的各个环节，包括查阅文献、设计实验、分析数据以及撰写和汇报研究成果。\n\n\n昂雪萌 2029届 行为科学（心理学方向）\n胡砚舒 2030届 行为科学\n黄珅申 2030届 行为科学\n黄昕钰 2030届 行为科学\n李怡静 2029届 行为科学（心理学方向）\n马艺嘉 2029届 行为科学（心理学方向）\n魏凡荟 2028届 行为科学（心理学方向）"
   },
   {
     "objectID": "zh/lab.html#lab-director",
@@ -54,6 +61,13 @@
     "title": "行为经济学实验室",
     "section": "实验室主任",
     "text": "实验室主任\n 万浩然 行为科学助理教授"
+  },
+  {
+    "objectID": "zh/lab.html#undergraduate-research-opportunities",
+    "href": "zh/lab.html#undergraduate-research-opportunities",
+    "title": "行为经济学实验室",
+    "section": "本科生科研机会",
+    "text": "本科生科研机会\n实验室目前已满员，暂不招募新的本科生研究助理。"
   },
   {
     "objectID": "zh/lab.html#immediate-rewards-committee",
@@ -95,7 +109,7 @@
     "href": "index.html",
     "title": "Haoran (Matt) Wan",
     "section": "",
-    "text": "haoran.wan@dukekunshan.edu.cn\n\nGoogle Scholar\nORCID\nGitHub\nCV\n\n\n\nDuke Kunshan University\n\nHaoran (Matt) Wan\nAssistant Professor of Behavioral Science\nDirector, Behavioral Economics Laboratory\n\n\n\nI study how delay and uncertainty affect the value people place on gains and losses. I am interested in how well the principles governing simple choices explain and predict more complex financial and health-related decisions. I also study when and why younger and older adults make different choices.\nI received my Ph.D. in Psychological & Brain Sciences from Washington University in St. Louis and my B.A. in Economics and Psychology from Reed College.\nAt Duke Kunshan, I teach Introduction to Behavioral Science and Institutions, Groups, and Society. I also mentor undergraduate researchers in my lab."
+    "text": "haoran.wan@dukekunshan.edu.cn\n\nGoogle Scholar\nORCID\nGitHub\nCV\n\n\n\nDuke Kunshan University\n\nHaoran (Matt) Wan\nAssistant Professor of Behavioral Science\nDirector, Behavioral Economics Laboratory\n\n\n\nI study how delay and uncertainty affect the value people place on gains and losses. A central question in my research is when and to what extent the principles governing relatively simple choices can explain and predict the more complex financial and health-related decisions people face in everyday life.\nI am particularly interested in when and why younger and older adults make different decisions and how their financial circumstances contribute to these differences. The long-term goal of my research is to inform efforts to improve health and financial well-being across adulthood.\nI received my Ph.D. in Psychological & Brain Sciences from Washington University in St. Louis and my B.A. in Economics and Psychology from Reed College.\nAt Duke Kunshan, I teach Introduction to Behavioral Science and Institutions, Groups, and Society. I also mentor undergraduate researchers in my lab."
   },
   {
     "objectID": "cv.html",
@@ -109,14 +123,21 @@
     "href": "lab.html",
     "title": "Behavioral Economics Laboratory",
     "section": "",
-    "text": "Duke Kunshan University\n\n\nWe use behavioral experiments and mathematical models to study how the timing and likelihood of gains and losses influence people’s choices.\nHow well do the principles governing simple choices explain and predict more complex decisions? When and why do younger and older adults choose differently?"
+    "text": "Duke Kunshan University\n\n\nWe study how the timing and likelihood of gains and losses influence people’s choices. Undergraduate researchers work with Haoran Wan to design and conduct behavioral experiments and test quantitative models of decision-making. Our long-term goal is to inform efforts to improve financial well-being and health across adulthood."
+  },
+  {
+    "objectID": "lab.html#current-research-projects",
+    "href": "lab.html#current-research-projects",
+    "title": "Behavioral Economics Laboratory",
+    "section": "Current Research Projects",
+    "text": "Current Research Projects\n\n\nPredicting Complex Decisions from Simple Choices\nMany important financial and health-related decisions involve several possible gains and losses. We use relatively simple choices to learn how people value each of these outcomes separately. We then investigate how well this information predicts their choices when these outcomes are combined, why such predictions sometimes fail, and how their accuracy varies across people and circumstances.\n\n\nAge Differences in Decision-Making\nDo the same principles predict choices equally well across adulthood? If younger and older adults place similar values on individual gains and losses, will they also make similar choices when they consider these outcomes together? We investigate how financial circumstances, cognitive abilities, personality traits, and psychological distress contribute to age differences in decision-making.\n\n\nLearn more about our research."
   },
   {
     "objectID": "lab.html#undergraduate-research-assistants",
     "href": "lab.html#undergraduate-research-assistants",
     "title": "Behavioral Economics Laboratory",
     "section": "Undergraduate Research Assistants",
-    "text": "Undergraduate Research Assistants\n\n\nXuemeng Ang Class of 2029 Behavioral Science (Psychology)\nYanshu Hu Class of 2030 Behavioral Science\nShenshen Huang Class of 2030 Behavioral Science\nXinyu Huang Class of 2030 Behavioral Science\nYijing Li Class of 2029 Behavioral Science (Psychology)\nYijia Ma Class of 2029 Behavioral Science (Psychology)\nFanhui Wei Class of 2028 Behavioral Science (Psychology)"
+    "text": "Undergraduate Research Assistants\nUndergraduate researchers contribute to all stages of our research, from reviewing the literature and developing experiments to analyzing data and communicating our findings.\n\n\nXuemeng Ang Class of 2029 Behavioral Science (Psychology)\nYanshu Hu Class of 2030 Behavioral Science\nShenshen Huang Class of 2030 Behavioral Science\nXinyu Huang Class of 2030 Behavioral Science\nYijing Li Class of 2029 Behavioral Science (Psychology)\nYijia Ma Class of 2029 Behavioral Science (Psychology)\nFanhui Wei Class of 2028 Behavioral Science (Psychology)"
   },
   {
     "objectID": "lab.html#lab-director",
@@ -124,6 +145,13 @@
     "title": "Behavioral Economics Laboratory",
     "section": "Lab Director",
     "text": "Lab Director\n Haoran (Matt) Wan Assistant Professor of Behavioral Science"
+  },
+  {
+    "objectID": "lab.html#undergraduate-research-opportunities",
+    "href": "lab.html#undergraduate-research-opportunities",
+    "title": "Behavioral Economics Laboratory",
+    "section": "Undergraduate Research Opportunities",
+    "text": "Undergraduate Research Opportunities\nThe lab is currently full and is not recruiting undergraduate research assistants."
   },
   {
     "objectID": "lab.html#immediate-rewards-committee",
@@ -137,42 +165,42 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "I study how people make decisions involving gains and losses that are delayed, uncertain, or both. Much of my research concerns discounting, the decrease in the subjective value of an outcome with increasing delay or decreasing probability.\nI use behavioral experiments and mathematical models to investigate the principles governing choice and the sources of age differences in decision-making."
+    "text": "To predict what someone will choose, how much do we need to know about the possible consequences of that choice? How much do we need to know about the person making the decision and the circumstances they face?\nThese questions guide my research on decision-making. Much of my work concerns discounting. People generally value a gain less if they have to wait for it or are less certain of receiving it. Similarly, a loss tends to seem less costly when it is delayed or uncertain.\nMy colleagues and I have studied how individual differences in discounting can be measured, how delay and probability interact to influence choice, and how age differences in decision-making vary with income and the characteristics of the outcomes involved.\nBuilding on this work, my lab uses behavioral experiments and quantitative models to investigate the principles governing choice, the conditions under which these principles generalize to more complex decisions, and the sources of age differences in decision-making. The long-term goal of this research is to inform efforts to improve financial well-being and health across adulthood."
   },
   {
     "objectID": "research.html#fundamental-principles",
     "href": "research.html#fundamental-principles",
     "title": "Research",
     "section": "From Simple Choices to Complex Decisions",
-    "text": "From Simple Choices to Complex Decisions\nWhen and to what extent can the principles governing relatively simple choices explain and predict more complex decisions?\n\nMuch of what we know about human decision-making comes from experiments that deliberately simplify the choices people face. By varying one attribute at a time, we can examine how choice depends on the amount, timing, and likelihood of an outcome and on whether it is a gain or a loss.\nAn important question is how well the principles established under these conditions hold when people consider several of these attributes simultaneously. My colleagues and I have found, for example, that people’s willingness to wait for a certain reward can depend on whether other choices they face involve uncertain rewards.\nMany important financial and health-related decisions involve a series of gains and losses that differ in both timing and likelihood. How much do we need to know about each outcome to predict the choices people make when these outcomes are combined?\nMy lab investigates when the principles governing simple choices are sufficient to explain more complex decisions, why they sometimes fail, and how the limits of their generality vary across individuals and circumstances.\n\n\nSelected publication\n\nDelay–probability asymmetry in discounting: An anomaly in multiattribute choice (Myerson et al., 2026)"
+    "text": "From Simple Choices to Complex Decisions\nWhen and to what extent can the principles governing relatively simple choices explain and predict more complex decisions?\n\nMuch of what we know about human decision-making comes from experiments that deliberately simplify the choices people face. By varying one attribute at a time, we can examine how choice depends on the amount, timing, and likelihood of an outcome and on whether it is a gain or a loss.\nAn important question is how well the principles established under these conditions hold when people consider several attributes simultaneously. My colleagues and I have found, for example, that people are more willing to wait for a certain reward when other choices they face involve rewards that are both delayed and uncertain.\nMany important financial and health-related decisions involve multiple outcomes. Consider the choice between two health insurance plans. One may require higher monthly premiums but substantially reduce what a person would have to pay in the event of a serious illness. How well can we predict which plan someone will choose from knowing how they value the additional costs and potential savings separately?\nMy lab investigates when knowledge of how people value individual gains and losses is sufficient to predict their choices when these outcomes are combined. We also examine why such predictions sometimes fail and how the limits of these predictions vary across individuals and circumstances.\n\n\nSelected publication\n\nDelay–probability asymmetry in discounting: An anomaly in multiattribute choice (Myerson et al., 2026)"
   },
   {
     "objectID": "research.html#age-differences",
     "href": "research.html#age-differences",
     "title": "Research",
     "section": "Age Differences in Decision-Making",
-    "text": "Age Differences in Decision-Making\nWhen and why do younger and older adults make different decisions?\n\nAdults of different ages may differ in their willingness to wait for a reward, accept financial risks, or postpone a payment. The reasons for these differences are often unclear. A preference for receiving money sooner, for example, may reflect how much a person values a future payment, the financial consequences of waiting, or uncertainty about receiving the money.\nIn our studies, older adults generally discounted delayed gains and losses less steeply than younger adults did. For probabilistic outcomes, older adults tended to discount probabilistic gains more steeply, but we found no age difference in the discounting of probabilistic losses.\nMy lab investigates how individual characteristics, financial circumstances, and the nature of the decision contribute to age differences in choice.\nYounger and older adults may differ in how they value the same gain or loss. How well do these differences predict age differences in decisions involving multiple outcomes? When do we also need to consider how younger and older adults combine these outcomes?\n\n\nSelected publications\n\nAge-related differences in delay discounting: Income matters (Wan et al., 2024)\nAge, income, and the discounting of delayed monetary losses (Wan et al., 2025)\nAge, income, and the discounting of delayed and probabilistic rewards (Wan et al., 2026)"
+    "text": "Age Differences in Decision-Making\nWhen and why do younger and older adults make different decisions?\n\nAdults of different ages may differ in their willingness to wait for a reward, accept financial risks, or postpone a payment. The reasons for these differences are often unclear. A preference for receiving money sooner, for example, may reflect how much a person values a future payment, the financial consequences of waiting, or uncertainty about receiving the money.\nOur research suggests that both the magnitude and direction of age differences in choice depend in part on people’s financial circumstances and the nature of the decision. Older adults were generally more willing than younger adults to wait for a larger monetary gain, particularly among those with lower incomes. They were also less willing to postpone a payment if doing so meant paying more, especially when larger amounts were at stake. When choosing between certain and uncertain gains, older adults tended to be more risk-averse than younger adults, although age differences were relatively small in later adulthood and among those with higher incomes. In our unpublished analyses, we found no significant age difference in risk preference when the possible outcomes were losses.\nMy lab investigates how financial circumstances, cognitive abilities, personality traits, and psychological distress contribute to these differences. We also ask how well the same principles of choice apply across adulthood. If we know how younger and older adults value individual gains and losses, how accurately can we predict age differences in decisions involving multiple outcomes? When do we also need to consider differences in how they combine these outcomes?\n\n\nSelected publications\n\nAge-related differences in delay discounting: Income matters (Wan et al., 2024)\nAge, income, and the discounting of delayed monetary losses (Wan et al., 2025)\nAge, income, and the discounting of delayed and probabilistic rewards (Wan et al., 2026)"
   },
   {
     "objectID": "research.html#measurement",
     "href": "research.html#measurement",
     "title": "Research",
     "section": "Measurement of Discounting",
-    "text": "Measurement of Discounting\nDo different procedures and measures of discounting capture the same individual differences in choice?\n\nOur understanding of individual and group differences in decision-making depends in part on how these differences are measured.\nMy colleagues and I have compared the adjusting-amount procedure with two questionnaires used to assess the discounting of delayed gains and losses. Our findings suggest that, for both gains and losses, different procedures and measures assess the same underlying construct.\nWe have also developed shorter versions of both questionnaires that retain the psychometric properties of the original instruments while reducing administration time by a third.\n\n\nSelected publications\n\nIndividual differences in degree of discounting: Do different procedures and measures assess the same construct? (Wan, Myerson, & Green, 2023)\nDelayed monetary losses: Do different procedures and discounting measures assess the same construct? (Wan, Green, & Myerson, 2024)\nBrief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires (Wan, Green, & Myerson, 2025)"
+    "text": "Measurement of Discounting\nDo different procedures and measures of discounting capture the same individual differences in choice?\n\nOur understanding of individual and group differences in decision-making depends in part on whether we reach similar conclusions when we measure these differences in different ways.\nMy colleagues and I have compared the adjusting-amount procedure with two questionnaires designed to assess the discounting of delayed gains and losses. For both gains and losses, individuals who discounted more steeply on one procedure tended to do so on the other. Our findings suggest that the different procedures and measures assess the same underlying construct.\nWe have also developed shorter versions of both questionnaires that retain the reliability and validity of the original instruments while reducing administration time by a third.\n\n\nSelected publications\n\nIndividual differences in degree of discounting: Do different procedures and measures assess the same construct? (Wan, Myerson, & Green, 2023)\nDelayed monetary losses: Do different procedures and discounting measures assess the same construct? (Wan, Green, & Myerson, 2024)\nBrief assessments of delay discounting: Two-amount monetary choice and delayed losses questionnaires (Wan, Green, & Myerson, 2025)"
   },
   {
     "objectID": "research.html#foundations",
     "href": "research.html#foundations",
     "title": "Research",
     "section": "Choice and Reinforcement in Nonhuman Animals",
-    "text": "Choice and Reinforcement in Nonhuman Animals\nHow general are the principles governing choice across species and different kinds of rewards?\n\nResearch with nonhuman animals allows us to study choice under conditions that can be controlled more precisely than is typically possible in research with humans.\nIn collaborative studies with rats, we have examined how the availability and cost of food and opportunities for social interaction influence the demand for each. We found, for example, that rats sought more opportunities for social interaction as the effort required to obtain food increased.\nOur research with pigeons has examined how uncertainty affects the value of food and what determines how many tokens pigeons accumulate before exchanging them for food.\n\n\nSelected publications\n\nA behavioral-economic analysis of demand and preference for social and food reinforcement in rats (Kirkman, Wan, & Hackenberg, 2022)\nDiscounting of probabilistic food reinforcement by pigeons (Oliveira et al., 2025)\nBehavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy (Wan, Tan, & Hackenberg, 2026)"
+    "text": "Choice and Reinforcement in Nonhuman Animals\nHow general are the principles governing choice across species and different kinds of rewards?\n\nHumans and other animals face a fundamental problem of choice. Given limited time and resources, how much effort should an individual devote to one activity at the expense of another? The answer depends in part on what alternatives are available, what each offers, and what must be given up to pursue it.\nExperiments with nonhuman animals allow us to vary these conditions systematically and test how well theories of choice predict behavior. In collaborative research with rats and pigeons, we have examined how readily one reward can substitute for another, how uncertainty affects the value of a reward, and when individuals consume resources as they become available or accumulate them for future use.\nOur findings suggest that some principles of choice generalize across remarkably different circumstances. For example, the same mathematical function describes how people discount uncertain monetary rewards and how pigeons discount uncertain food rewards.\n\n\nSelected publications\n\nA behavioral-economic analysis of demand and preference for social and food reinforcement in rats (Kirkman, Wan, & Hackenberg, 2022)\nDiscounting of probabilistic food reinforcement by pigeons (Oliveira et al., 2025)\nBehavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy (Wan, Tan, & Hackenberg, 2026)"
   },
   {
     "objectID": "zh/index.html",
     "href": "zh/index.html",
     "title": "万浩然",
     "section": "",
-    "text": "haoran.wan@dukekunshan.edu.cn\n\nGoogle Scholar\nORCID\nGitHub\nCV\n\n\n\n昆山杜克大学\n\n万浩然\n行为科学助理教授\n行为经济学实验室主任\n\n\n\n我研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。我希望了解，从简单选择中发现的规律，能在多大程度上解释和预测日常生活中更为复杂的财务和健康决策。我也关注年轻人和老年人在什么情况下会做出不同的选择，以及这些差异从何而来。\n我在圣路易斯华盛顿大学（Washington University in St. Louis）获得心理与脑科学博士学位。此前，我在里德学院（Reed College）主修经济学与心理学，获得文学学士学位。\n我在昆山杜克大学讲授 Introduction to Behavioral Science 和 Institutions, Groups, and Society 两门本科课程，并指导本科生开展科研工作。"
+    "text": "haoran.wan@dukekunshan.edu.cn\n\nGoogle Scholar\nORCID\nGitHub\nCV\n\n\n\n昆山杜克大学\n\n万浩然\n行为科学助理教授\n行为经济学实验室主任\n\n\n\n我研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。我关心的一个基本问题是，从相对简单的选择中发现的规律，在什么情况下、又能在多大程度上解释和预测日常生活中更为复杂的财务和健康决策。\n我尤其关注年轻人和老年人在什么情况下会做出不同的选择、这些差异从何而来，以及个人的经济状况在其中起什么作用。从长远来看，我希望这些研究能为改善不同年龄段成年人的健康状况、增进其经济福祉提供科学依据。\n我在圣路易斯华盛顿大学（Washington University in St. Louis）获得心理与脑科学博士学位。此前，我在里德学院（Reed College）主修经济学与心理学，获得文学学士学位。\n我在昆山杜克大学讲授 Introduction to Behavioral Science 和 Institutions, Groups, and Society 两门本科课程，并指导本科生开展科研工作。"
   },
   {
     "objectID": "zh/publications.html",
