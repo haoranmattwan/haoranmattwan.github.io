@@ -45,7 +45,9 @@ Director, Behavioral Economics Laboratory]{.roles}
 :::
 
 ::: {.home-bio}
-I study how delay and uncertainty affect the value people place on gains and losses. I am interested in how well the principles governing simple choices explain and predict more complex financial and health-related decisions. I also study when and why younger and older adults make different choices.
+I study how delay and uncertainty affect the value people place on gains and losses. A central question in my research is when and to what extent the principles governing relatively simple choices can explain and predict the more complex financial and health-related decisions people face in everyday life.
+
+I am particularly interested in when and why younger and older adults make different decisions and how their financial circumstances contribute to these differences. The long-term goal of my research is to inform efforts to improve health and financial well-being across adulthood.
 
 I received my Ph.D. in Psychological & Brain Sciences from Washington University in St. Louis and my B.A. in Economics and Psychology from Reed College.
 

@@ -3,7 +3,7 @@
 ### 2026 {#pub-2026 .pub-year}
 
 - **Wan, H.**, Myerson, J., Green, L., Strube, M. J., & Hale, S. (2026). [Age, income, and the discounting of delayed and probabilistic rewards.](https://doi.org/10.3389/fpsyg.2026.1765142) *Frontiers in Psychology, 17*, 1765142.
-  [[Code](https://github.com/haoranmattwan/age-income-gain-discounting-2026){aria-label="Code for age, income, and reward discounting"} · [Data](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1765142/full#supplementary-material){aria-label="Data for age, income, and reward discounting"}]{.pub-resources}
+  [[Code](https://github.com/haoranmattwan/age-income-gain-discounting-2026){aria-label="Code for age, income, and reward discounting"} · [Data](https://ndownloader.figshare.com/files/65511612){aria-label="Data for age, income, and reward discounting"}]{.pub-resources}
 - **Wan, H.**, Tan, L., & Hackenberg, T. D. (2026). [Behavioral economic analysis of pigeons’ token accumulation and reinforcer demand in a laboratory-based token economy.](https://doi.org/10.1002/jeab.70095) *Journal of the Experimental Analysis of Behavior, 125*(2), e70095.
   [[Code](https://github.com/haoranmattwan/pigeon_token_economy_2026){aria-label="Code for token accumulation and demand in pigeons"} · [Data](https://osf.io/a7523){aria-label="Data for token accumulation and demand in pigeons"}]{.pub-resources}
 - Myerson, J., Green, L., Vanderveldt, A., & **Wan, H.** (2026). [Delay–probability asymmetry in discounting: An anomaly in multiattribute choice.](https://doi.org/10.1002/jeab.70123) *Journal of the Experimental Analysis of Behavior, 126*(1), e70123.
@@ -30,13 +30,13 @@
 - **Wan, H.**, Myerson, J., & Green, L. (2023). [Individual differences in degree of discounting: Do different procedures and measures assess the same construct?](https://doi.org/10.1016/j.beproc.2023.104864) *Behavioural Processes, 208*, 104864.
   [[Code](https://github.com/haoranmattwan/discounting-delayed-gains-procedure-comparison-2023){aria-label="Code for the comparison of delayed reward measures"} · [Data available on request](https://github.com/haoranmattwan/discounting-delayed-gains-procedure-comparison-2023#analysis){aria-label="Data available on request for the comparison of delayed reward measures"}]{.pub-resources}
 - Schulingkamp, R., **Wan, H.**, & Hackenberg, T. D. (2023). [Social familiarity and reinforcement value: A behavioral-economic analysis of demand for social interaction with cagemate and non-cagemate female rats.](https://doi.org/10.3389/fpsyg.2023.1158365) *Frontiers in Psychology, 14*, 1158365.
-  [[Code](https://github.com/haoranmattwan/demand-analysis-social-familiarity-2023){aria-label="Code for social familiarity and reinforcement"} · [Data](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1158365/full#supplementary-material){aria-label="Data for social familiarity and reinforcement"}]{.pub-resources}
+  [[Code](https://github.com/haoranmattwan/demand-analysis-social-familiarity-2023){aria-label="Code for social familiarity and reinforcement"} · [Data](https://pmc-oa-opendata.s3.amazonaws.com/PMC10213623.1/Table_1.docx){aria-label="Data for social familiarity and reinforcement"}]{.pub-resources}
 
 ### 2022 {#pub-2022 .pub-year}
 
 - Kirkman, C., **Wan, H.**, & Hackenberg, T. D. (2022). [A behavioral-economic analysis of demand and preference for social and food reinforcement in rats.](https://doi.org/10.1016/j.lmot.2021.101780) *Learning and Motivation, 77*, 101780.\
   [*Cyrus Kirkman and Haoran Wan share first authorship.*]{.pub-authorship .small}
-  [[Code](https://github.com/haoranmattwan/behavioral-economic-demand-analysis-2022){aria-label="Code for social and food reinforcement in rats"} · [Data availability](https://github.com/haoranmattwan/behavioral-economic-demand-analysis-2022#data-availability){aria-label="Data availability for social and food reinforcement in rats"}]{.pub-resources}
+  [[Code](https://github.com/haoranmattwan/behavioral-economic-demand-analysis-2022){aria-label="Code for social and food reinforcement in rats"} · [Data availability](https://github.com/haoranmattwan/behavioral-economic-demand-analysis-2022#analysis){aria-label="Data availability for social and food reinforcement in rats"}]{.pub-resources}
 
 ### 2021 {#pub-2021 .pub-year}
 

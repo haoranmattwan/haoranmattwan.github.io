@@ -24,12 +24,26 @@ comments: false
 
 # 行为经济学实验室 {#behavioral-economics-lab .unnumbered}
 
-我们通过行为实验和数学建模，研究人们如何在眼前与长远的得失之间做出取舍，以及不确定性如何影响他们的选择。
-
-从简单选择中发现的规律，能在多大程度上解释和预测更复杂的决策？年轻人和老年人在什么情况下会做出不同的选择，原因又是什么？
+我们研究收益和损失发生的时间及可能性如何影响人们的选择。在实验室里，本科生研究助理与万浩然老师共同设计和开展行为实验，检验数学模型能否准确预测人们的选择。我们实验室长期目标是改善不同年龄段成年人的健康状况、增进其经济福祉提供科学依据。
 :::
 
+## 当前研究项目 {#current-research-projects .lab-section}
+
+::: {.lab-projects}
+### 从简单选择到复杂决策 {#predicting-complex-decisions}
+
+日常生活中，许多关乎财务和健康的重要决策都涉及多项得失。我们通过人们在相对简单的情境中做出的选择，了解他们如何看待每一项收益和损失。当人们需要综合考虑这些得失时，仅凭这些信息，我们能在多大程度上预测他们的选择？我们还探究为什么这样的预测有时会失准，以及预测的准确程度如何因人、因情境而异。
+
+### 决策中的年龄差异 {#age-differences}
+
+选择行为的基本规律能否同样适用于不同年龄段的成年人？如果年轻人和老年人对每一项收益和损失的评价都很接近，那么在综合考虑这些得失时，他们也会做出相似的选择吗？我们探讨个人的经济状况、认知能力、人格特质和心理困扰在多大程度上能够解释决策中的年龄差异。
+:::
+
+有关实验室研究工作的更多介绍，请参见[研究方向](research.qmd)。
+
 ## 本科生研究助理 {#undergraduate-research-assistants .lab-section .lab-students}
+
+本科生研究助理参与科研工作的各个环节，包括查阅文献、设计实验、分析数据以及撰写和汇报研究成果。
 
 <!-- 照片和自我介绍均为可选项，请与姓名写在同一行。
      照片放在姓名前，格式可参照下方实验室主任的 <img> 标签。
@@ -45,7 +59,11 @@ comments: false
 
 ## 实验室主任 {#lab-director .lab-section}
 
-<img src="../assets/haoran-wan-small.webp" alt="万浩然的个人照" width="360" height="343" loading="lazy" decoding="async"> **万浩然** [行为科学助理教授]{.lab-details}
+<img src="../assets/haoran-wan-small.webp" alt="万浩然的个人照" width="360" height="343" loading="lazy" decoding="async"> **[万浩然](index.qmd)** [行为科学助理教授]{.lab-details}
+
+## 本科生科研机会 {#undergraduate-research-opportunities .lab-section}
+
+实验室目前已满员，暂不招募新的本科生研究助理。
 
 ## 即时奖赏委员会 {#immediate-rewards-committee .lab-section .lab-committee}
 

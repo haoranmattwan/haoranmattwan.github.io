@@ -24,12 +24,26 @@ comments: false
 
 # Behavioral Economics Laboratory {#behavioral-economics-lab .unnumbered}
 
-We use behavioral experiments and mathematical models to study how the timing and likelihood of gains and losses influence people’s choices.
-
-How well do the principles governing simple choices explain and predict more complex decisions? When and why do younger and older adults choose differently?
+We study how the timing and likelihood of gains and losses influence people's choices. Undergraduate researchers work with Haoran Wan to design and conduct behavioral experiments and test quantitative models of decision-making. Our long-term goal is to inform efforts to improve financial well-being and health across adulthood.
 :::
 
+## Current Research Projects {#current-research-projects .lab-section}
+
+::: {.lab-projects}
+### Predicting Complex Decisions from Simple Choices {#predicting-complex-decisions}
+
+Many important financial and health-related decisions involve several possible gains and losses. We use relatively simple choices to learn how people value each of these outcomes separately. We then investigate how well this information predicts their choices when these outcomes are combined, why such predictions sometimes fail, and how their accuracy varies across people and circumstances.
+
+### Age Differences in Decision-Making {#age-differences}
+
+Do the same principles predict choices equally well across adulthood? If younger and older adults place similar values on individual gains and losses, will they also make similar choices when they consider these outcomes together? We investigate how financial circumstances, cognitive abilities, personality traits, and psychological distress contribute to age differences in decision-making.
+:::
+
+Learn more about our [research](research.qmd).
+
 ## Undergraduate Research Assistants {#undergraduate-research-assistants .lab-section .lab-students}
+
+Undergraduate researchers contribute to all stages of our research, from reviewing the literature and developing experiments to analyzing data and communicating our findings.
 
 <!-- Each entry can include either or both of the following on the same line.
      Before the name, add a portrait using the director's <img> format below.
@@ -45,7 +59,11 @@ How well do the principles governing simple choices explain and predict more com
 
 ## Lab Director {#lab-director .lab-section}
 
-<img src="assets/haoran-wan-small.webp" alt="Portrait of Haoran (Matt) Wan" width="360" height="343" loading="lazy" decoding="async"> **Haoran (Matt) Wan** [Assistant Professor of Behavioral Science]{.lab-details}
+<img src="assets/haoran-wan-small.webp" alt="Portrait of Haoran (Matt) Wan" width="360" height="343" loading="lazy" decoding="async"> **[Haoran (Matt) Wan](index.qmd)** [Assistant Professor of Behavioral Science]{.lab-details}
+
+## Undergraduate Research Opportunities {#undergraduate-research-opportunities .lab-section}
+
+The lab is currently full and is not recruiting undergraduate research assistants.
 
 ## The Immediate Rewards Committee {#immediate-rewards-committee .lab-section .lab-committee}
 
